@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Game Port Ledger</title>
+<meta name="claude:search" content="A searchable ledger of well-known PC and console games and whether each has an official port to Linux, Android or iPadOS. Every port links to its store listing as evidence, checked against Steam, the App Store and Google Play. Styled like a shipping manifest with stamped platform columns, filters and a combination chart.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a reference ledger, dense and exact
+   IDEA a port authority's shipping manifest: each game is cargo, each platform a stamped destination
+   PICTURE the combination chart: how many games reached which set of platforms, bars stamped in platform colours
+   COLOUR white paper, black ink, Tux yellow, Android green, iPad blue as stamp colours; night = harbour black
+   TYPE Big Shoulders Display (port signage) + IBM Plex Sans
+   LAYOUT title and three big counts across the top, chart full width beneath, then filters and the manifest table; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101214);--ink:light-dark(#111111,#eceae4);--mute:light-dark(#5d5d5d,#a3a39c);--rule:light-dark(#dcdcd6,#2c2f33);--soft:light-dark(#f4f3ee,#181b1e);--lin:light-dark(#b07d00,#f6be2a);--and:light-dark(#0f8a4a,#3ddc84);--ipd:light-dark(#0062cc,#5aa9ff);--no:light-dark(#c9c9c2,#3a3d41)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{background:var(--soft);border-bottom:2px solid var(--ink)}
+h1{font:900 clamp(36px,5.4vw,58px)/1.02 "Big Shoulders Display",Impact,sans-serif;letter-spacing:-.01em;margin:0 0 10px;text-wrap:balance}
+h2{font:700 30px/1.1 "Big Shoulders Display",Impact,sans-serif;margin:0 0 8px}
+.lede{max-width:68ch;margin:0;color:var(--mute)}
+.top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:end}
+.counts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.cnt{border-top:6px solid var(--c);padding-top:6px}
+.cnt b{display:block;font:900 clamp(38px,5vw,60px)/1 "Big Shoulders Display",Impact,sans-serif;color:var(--c)}
+.cnt span{font-size:14px;color:var(--mute)}
+.combo{margin-top:28px;display:grid;gap:6px}
+.crow{display:grid;grid-template-columns:96px minmax(0,1fr) 44px;gap:10px;align-items:center;font-size:14px}
+.chips{display:flex;gap:3px}
+.chip{width:28px;height:22px;border-radius:3px;background:var(--no);color:var(--bg);font:700 11px/22px "IBM Plex Sans";text-align:center}
+.chip.on{background:var(--k)}
+.bar{height:22px;background:var(--ink);border-radius:2px;min-width:2px}
+.crow .v{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.crow button{all:unset;cursor:pointer;display:contents}
+.crow:hover .bar{opacity:.75}
+.note{font-size:14px;color:var(--mute);margin-top:10px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:16px}
+.tools input{font:16px "IBM Plex Sans";padding:10px 12px;border:1.5px solid var(--ink);border-radius:4px;background:var(--bg);color:var(--ink);flex:1 1 220px;min-height:44px}
+.tg{font:600 15px "IBM Plex Sans";min-height:44px;padding:0 14px;border-radius:4px;border:1.5px solid var(--c,var(--ink));background:var(--bg);color:var(--ink);cursor:pointer}
+.tg[aria-pressed=true]{background:var(--c,var(--ink));color:var(--bg)}
+.tg:focus-visible,.tools input:focus-visible,.ev:focus-visible{outline:3px solid var(--ipd);outline-offset:2px}
+select.tg{padding-right:8px}
+.shown{font-size:14px;color:var(--mute);margin:0 0 8px}
+table{width:100%;border-collapse:collapse}
+th{font:600 13px "IBM Plex Sans";text-align:left;color:var(--mute);border-bottom:2px solid var(--ink);padding:8px 8px}
+td{border-bottom:1px solid var(--rule);padding:10px 8px;vertical-align:top}
+td.g b{display:block;font-weight:600}
+td.g small{color:var(--mute);font-size:13px}
+.st{display:inline-block;font:700 13px/1.2 "IBM Plex Sans";padding:5px 8px;border:2px solid var(--c);color:var(--c);border-radius:3px;text-decoration:none;transform:rotate(-2deg);white-space:nowrap}
+a.st:hover{background:var(--c);color:var(--bg)}
+.st.no{--c:var(--no);transform:none;font-weight:500}
+.ev{display:block;font-size:13px;color:var(--mute);margin-top:4px;line-height:1.35}
+.empty{padding:28px 0;color:var(--mute)}
+.method{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.method div{border-top:4px solid var(--c);padding-top:10px}
+.method p{margin:0 0 8px;font-size:15px}
+footer{font-size:14px;color:var(--mute);border-top:1px solid var(--rule)}
+@media(max-width:900px){.top{grid-template-columns:minmax(0,1fr)}.method{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:5.5em}.stack td::before{content:attr(data-l);float:inline-start;width:5em;margin-inline-start:-5.5em;color:var(--mute);font-size:13px}.stack td.g{padding-inline-start:0}.stack td.g::before{display:none}.crow{grid-template-columns:96px minmax(0,1fr) 36px}}
+@media(prefers-reduced-motion:no-preference){.bar{transition:width .5s ease}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+ <div class="top">
+  <div>
+   <h1>Which big PC and console games have official ports to Linux, Android and iPad</h1>
+   <p class="lede">__LEDE__</p>
+  </div>
+  <div class="counts">
+   <div class="cnt" style="--c:var(--lin)"><b id="cL">0</b><span>native on Linux (Steam)</span></div>
+   <div class="cnt" style="--c:var(--and)"><b id="cA">0</b><span>on Android (Google Play)</span></div>
+   <div class="cnt" style="--c:var(--ipd)"><b id="cI">0</b><span>on iPad (App Store)</span></div>
+  </div>
+ </div>
+ <div class="combo" id="combo" aria-label="Games by combination of platforms"></div>
+ <p class="note">Withdrawn Linux builds count as no Linux. Click a bar to filter the ledger. L = Linux, A = Android, i = iPadOS.</p>
+</div></header>
+
+<main class="band"><div class="wrap">
+ <div class="tools">
+  <input id="q" type="search" placeholder="Search a game or developer" aria-label="Search">
+  <button class="tg" id="fL" style="--c:var(--lin)" aria-pressed="false">Linux</button>
+  <button class="tg" id="fA" style="--c:var(--and)" aria-pressed="false">Android</button>
+  <button class="tg" id="fI" style="--c:var(--ipd)" aria-pressed="false">iPadOS</button>
+  <select class="tg" id="sort" aria-label="Sort"><option value="n">A to Z</option><option value="y">Oldest first</option><option value="c">Most platforms</option></select>
+ </div>
+ <p class="shown" id="shown"></p>
+ <div class="scroll"><table class="stack"><thead><tr><th>Game</th><th>Linux</th><th>Android</th><th>iPadOS</th></tr></thead><tbody id="rows"></tbody></table></div>
+</div></main>
+
+<section class="band" style="background:var(--soft)"><div class="wrap">
+ <h2>How each port was verified</h2>
+ <div class="method">
+  <div style="--c:var(--lin)"><p><b>Linux.</b> Steam's store API (<code>appdetails</code>) for the game's own app ID returns <code>platforms.linux = true</code>, meaning a native Linux build ships through Steam. Proton compatibility does not count.</p><p>The stamp links to the Steam store page, which shows the SteamOS + Linux icon.</p></div>
+  <div style="--c:var(--and)"><p><b>Android.</b> The game's Google Play listing loaded from the US store, and its title and developer were matched to the game by hand. Netflix Games editions count; streaming apps do not.</p><p>The stamp links to that listing.</p></div>
+  <div style="--c:var(--ipd)"><p><b>iPadOS.</b> Apple's iTunes Lookup API returns the listing with iPad models in <code>supportedDevices</code>; title and seller matched by hand. Apple Arcade and Netflix editions count.</p><p>The stamp links to the App Store page; the date is the listing's first release.</p></div>
+ </div>
+ <p class="note">Cross-checked against Wikidata store IDs where present. A dash means no listing was found on __DATE__. “Withdrawn” means Steam still shows the Linux system requirements but no longer offers the Linux build. Mobile ports that have been removed from a store show as a dash. Games are a curated set of about __N__ notable titles, not every game on these stores.</p>
+</div></section>
+<footer class="band"><div class="wrap">Checked __DATE__ · Steam, App Store (US), Google Play (US), Wikidata.</div></footer>
+
+<script>
+{
+const DATA=__DATA__;
+const K=[['l','L','--lin'],['a','A','--and'],['i','i','--ipd']];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const key=g=>K.map(k=>g[k[0]]?1:0).join('');
+const st={q:'',f:{l:0,a:0,i:0},combo:null,sort:'n'};
+document.getElementById('cL').textContent=DATA.filter(g=>g.l).length;
+document.getElementById('cA').textContent=DATA.filter(g=>g.a).length;
+document.getElementById('cI').textContent=DATA.filter(g=>g.i).length;
+const combos={};for(const g of DATA){const k=key(g);combos[k]=(combos[k]||0)+1}
+const order=Object.keys(combos).sort((a,b)=>combos[b]-combos[a]);
+const max=Math.max(...Object.values(combos));
+const cEl=document.getElementById('combo');
+const drawCombo=()=>{cEl.innerHTML=order.map(k=>`<div class="crow" data-k="${k}" role="button" tabindex="0" aria-pressed="${st.combo===k}" style="${st.combo&&st.combo!==k?'opacity:.35':''};cursor:pointer"><span class="chips">${K.map((p,j)=>`<span class="chip ${k[j]==='1'?'on':''}" style="--k:var(${p[2]})">${p[1]}</span>`).join('')}</span><span class="bar" style="width:${combos[k]/max*100}%"></span><span class="v">${combos[k]}</span></div>`).join('')};
+const cell=(g,k,lab)=>{const v=g[k];
+ if(!v&&k==='l'&&g.lw)return`<td data-l="${lab}"><a class="st no" href="${esc(g.lw.u)}" target="_blank" rel="noopener">Withdrawn</a><span class="ev">${esc(g.lw.e)}</span></td>`;
+ if(!v)return`<td data-l="${lab}"><span class="st no">—</span></td>`;
+ const c=k==='l'?'--lin':k==='a'?'--and':'--ipd';
+ return`<td data-l="${lab}"><a class="st" style="--c:var(${c})" href="${esc(v.u)}" target="_blank" rel="noopener">${k==='l'?'Native':esc(v.d||'Listed')}</a><span class="ev">${esc(v.e)}</span></td>`};
+const rows=document.getElementById('rows'),shown=document.getElementById('shown');
+const render=()=>{const q=st.q.toLowerCase();
+ let list=DATA.filter(g=>(!q||(g.n+' '+(g.dev||'')).toLowerCase().includes(q))&&K.every(([k])=>!st.f[k]||g[k])&&(!st.combo||key(g)===st.combo));
+ const cnt=g=>K.filter(([k])=>g[k]).length;
+ list.sort(st.sort==='y'?(a,b)=>(a.y||9999)-(b.y||9999)||a.n.localeCompare(b.n):st.sort==='c'?(a,b)=>cnt(b)-cnt(a)||a.n.localeCompare(b.n):(a,b)=>a.n.localeCompare(b.n));
+ shown.textContent=`${list.length} of ${DATA.length} games`+(st.combo?' in the selected combination':'');
+ rows.innerHTML=list.length?list.map(g=>`<tr><td class="g"><b>${esc(g.n)}</b><small>${esc([g.dev,g.y?'Steam '+g.y:'' ].filter(Boolean).join(' · '))}</small>${g.note?`<small style="display:block">${esc(g.note)}</small>`:''}</td>${cell(g,'l','Linux')}${cell(g,'a','Android')}${cell(g,'i','iPadOS')}</tr>`).join(''):`<tr><td colspan="4" class="empty">No games match. Clear the search or a filter.</td></tr>`;
+ drawCombo()};
+document.getElementById('q').addEventListener('input',e=>{st.q=e.target.value;render()});
+for(const [k,,] of K){const b=document.getElementById('f'+k.toUpperCase());b.addEventListener('click',()=>{st.f[k]=st.f[k]?0:1;b.setAttribute('aria-pressed',!!st.f[k]);render()})}
+document.getElementById('sort').addEventListener('change',e=>{st.sort=e.target.value;render()});
+const pick=el=>{const r=el.closest('.crow');if(!r)return;st.combo=st.combo===r.dataset.k?null:r.dataset.k;render()};
+cEl.addEventListener('click',e=>pick(e.target));
+cEl.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(e.target)}});
+render();
+}
+</script>
+</body>
+</html>

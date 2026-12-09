@@ -1,0 +1,202 @@
+730 Counter-Strike 2
+570 Dota 2
+620 Portal 2
+400 Portal
+220 Half-Life 2
+440 Team Fortress 2
+550 Left 4 Dead 2
+70 Half-Life
+8930 Sid Meier's Civilization V
+289070 Sid Meier's Civilization VI
+1295660 Sid Meier's Civilization VII
+268500 XCOM 2
+200510 XCOM: Enemy Unknown
+49520 Borderlands 2
+261640 Borderlands: The Pre-Sequel
+8870 BioShock Infinite
+412020 Metro Exodus
+287390 Metro: Last Light Redux
+286690 Metro 2033 Redux
+750920 Shadow of the Tomb Raider
+391220 Rise of the Tomb Raider
+203160 Tomb Raider
+337000 Deus Ex: Mankind Divided
+779340 Total War: Three Kingdoms
+594570 Total War: Warhammer II
+364360 Total War: Warhammer
+214950 Total War: Rome II
+885970 Total War: Rome Remastered
+325610 Total War: Attila
+201270 Total War: Shogun 2
+4760 Rome: Total War
+4700 Medieval II: Total War
+10500 Empire: Total War
+319630 Life is Strange
+554620 Life is Strange: Before the Storm
+532210 Life is Strange 2
+239140 Dying Light
+234140 Mad Max
+214490 Alien: Isolation
+236870 HITMAN
+863550 HITMAN 2
+1659040 HITMAN World of Assassination
+241930 Middle-earth: Shadow of Mordor
+413150 Stardew Valley
+105600 Terraria
+427520 Factorio
+294100 RimWorld
+255710 Cities: Skylines
+367520 Hollow Knight
+504230 Celeste
+588650 Dead Cells
+646570 Slay the Spire
+892970 Valheim
+227300 Euro Truck Simulator 2
+270880 American Truck Simulator
+262060 Darkest Dungeon
+291650 Pillars of Eternity
+560130 Pillars of Eternity II
+250760 Shovel Knight
+228280 Baldur's Gate: Enhanced Edition
+257350 Baldur's Gate II: Enhanced Edition
+466300 Planescape: Torment Enhanced Edition
+321800 Icewind Dale: Enhanced Edition
+704450 Neverwinter Nights: Enhanced Edition
+3830 Psychonauts
+48700 Mount & Blade: Warband
+236850 Europa Universalis IV
+1158310 Crusader Kings III
+281990 Stellaris
+394360 Hearts of Iron IV
+310560 DiRT Rally
+421020 DiRT 4
+515220 F1 2017
+255220 GRID Autosport
+231430 Company of Heroes 2
+228200 Company of Heroes
+285190 Warhammer 40,000: Dawn of War III
+15620 Warhammer 40,000: Dawn of War II
+55230 Saints Row: The Third
+206420 Saints Row IV
+20920 The Witcher 2
+32370 Star Wars: Knights of the Old Republic
+208580 Star Wars: Knights of the Old Republic II
+7110 Jade Empire
+1145360 Hades
+1794680 Vampire Survivors
+2379780 Balatro
+12120 Grand Theft Auto: San Andreas
+12110 Grand Theft Auto: Vice City
+12100 Grand Theft Auto III
+12200 Bully: Scholarship Edition
+12140 Max Payne
+1546990 GTA: The Trilogy – Definitive Edition
+2668510 Red Dead Redemption
+1196590 Resident Evil Village
+2050650 Resident Evil 4 (2023)
+418370 Resident Evil 7
+883710 Resident Evil 2 (2019)
+952060 Resident Evil 3 (2020)
+1850570 Death Stranding Director's Cut
+3035570 Assassin's Creed Mirage
+3159330 Assassin's Creed Shadows
+2751000 Prince of Persia: The Lost Crown
+1562430 DREDGE
+304430 INSIDE
+48000 LIMBO
+475150 Titan Quest Anniversary Edition
+316720 Grim Fandango Remastered
+388210 Day of the Tentacle Remastered
+228360 Full Throttle Remastered
+32360 The Secret of Monkey Island: Special Edition
+237990 The Banner Saga
+212680 FTL: Faster Than Light
+590380 Into the Breach
+388880 Oxenfree
+481510 Night in the Woods
+239030 Papers, Please
+260230 Valiant Hearts
+584400 Sonic Mania
+569860 Thimbleweed Park
+210970 The Witness
+22000 World of Goo
+247080 Crypt of the NecroDancer
+107100 Bastion
+237930 Transistor
+972660 Spiritfarer
+653530 Return of the Obra Dinn
+1942280 Brotato
+466560 Northgard
+219740 Don't Starve
+314660 Oddworld: New 'n' Tasty
+39140 Final Fantasy VII
+1026680 Final Fantasy VIII Remastered
+377840 Final Fantasy IX
+613830 Chrono Trigger
+787480 Phoenix Wright: Ace Attorney Trilogy
+3590 Plants vs. Zombies
+233130 Shadow Warrior
+41070 Serious Sam 3
+57300 Amnesia: The Dark Descent
+282140 SOMA
+383870 Firewatch
+391540 Undertale
+240760 Wasteland 2
+272270 Torment: Tides of Numenera
+220200 Kerbal Space Program
+50300 Spec Ops: The Line
+252950 Rocket League
+218620 PAYDAY 2
+2478970 Tomb Raider I-III Remastered
+1361510 Tomb Raider IV-VI Remastered
+1190460 Death Stranding
+292030 The Witcher 3: Wild Hunt
+1091500 Cyberpunk 2077
+2208920 Assassin's Creed Valhalla
+1593500 God of War
+1817070 Marvel's Spider-Man Remastered
+289650 Assassin's Creed Unity
+105450 Age of Empires II
+813780 Age of Empires II: Definitive Edition
+1466860 Age of Empires IV
+24240 PAYDAY: The Heist
+251570 7 Days to Die
+346110 ARK: Survival Evolved
+264710 Subnautica
+268910 Cuphead
+387290 Ori and the Blind Forest
+632470 Disco Elysium
+1086940 Baldur's Gate 3
+435150 Divinity: Original Sin 2
+374320 Dark Souls III
+1245620 Elden Ring
+289130 Endless Legend
+1222680 Need for Speed Heat
+271590 Grand Theft Auto V
+1174180 Red Dead Redemption 2
+22330 The Elder Scrolls IV: Oblivion
+72850 The Elder Scrolls V: Skyrim
+377160 Fallout 4
+1172470 Apex Legends
+381210 Dead by Daylight
+252490 Rust
+211820 Starbound
+322330 Don't Starve Together
+1966720 Lethal Company
+945360 Among Us
+2161700 Persona 3 Reload
+1687950 Persona 5 Royal
+1113000 Persona 4 Golden
+582010 Monster Hunter: World
+1446780 Monster Hunter Rise
+2246340 Monster Hunter Wilds
+1172380 Star Wars Jedi: Fallen Order
+2215430 Ghost of Tsushima
+1888930 The Last of Us Part I
+1716740 Starfield
+1151640 Horizon Zero Dawn
+311210 Call of Duty: Black Ops III
+1938090 Call of Duty
+203140 Hitman: Absolution
+6860 Hitman: Blood Money
+2060130 Return to Monkey Island
