@@ -1,38 +1,21 @@
 #!/usr/bin/env python3
-"""raw.json + picks.json -> index.html. picks: {steamid: {"i": trackId|null, "a": "pkg"|null, "note": str}}"""
-import json, pathlib, re, datetime
+"""data/ledger.json + template.html -> site/index.html"""
+import json, pathlib, datetime
 D = pathlib.Path(__file__).parent
-raw = json.loads((D / 'raw.json').read_text())
-picks = json.loads((D / 'picks.json').read_text())
+db = json.loads((D / 'data' / 'ledger.json').read_text())
 today = datetime.date.today().strftime('%-d %B %Y')
-out = []
-for k, r in raw.items():
-    p = picks.get(k, {})
-    s = r.get('steam')
-    g = {'n': r['name']}
-    if s:
-        g['dev'] = ', '.join((s.get('dev') or [])[:2])
-        m = re.search(r'(19|20)\d\d', s.get('release') or '')
-        if m: g['y'] = int(m.group(0))
-        if s['platforms'].get('linux'):
-            g['l'] = {'u': f'https://store.steampowered.com/app/{k}/', 'e': f'Steam app {k}: platforms.linux = true'}
-        elif s.get('linux_os_req'):
-            os_ = s['linux_os_req'].split(' Processor')[0]
-            g['lw'] = {'u': f'https://store.steampowered.com/app/{k}/', 'e': f'Steam still lists Linux OS “{os_}” but platforms.linux = false'}
-    if p.get('i'):
-        c = next(c for c in r['ios_cand'] if c['id'] == p['i'])
-        assert c['ipad'], (r['name'], c)
-        g['i'] = {'u': c['url'], 'd': 'App Store', 'e': f"{c['name']} · {c['seller']} · since {c['released']}"}
-    if p.get('a'):
-        c = next(c for c in r['play_cand'] if c['id'] == p['a'] and c['ok'])
-        g['a'] = {'u': f"https://play.google.com/store/apps/details?id={c['id']}", 'd': 'Google Play', 'e': f"{c['title']} · {c['dev'] or c['id']}"}
-    if p.get('note'): g['note'] = p['note']
-    if any(x in g for x in ('l','lw','a','i')): out.append(g)
-n = len(out)
-ported = sum(1 for g in out if g.get('l') or g.get('a') or g.get('i'))
-lede = (f"{ported} of {n} well-known games checked have at least one official port. "
-        "Every stamp below links to the store listing that proves it, checked on " + today + ".")
+gl = db['games']
+n_proj = sum(len(g['projects']) for g in gl)
+lede = (f"{len(gl)} games and {n_proj} community port projects: source ports, decompilations, open-source games and homebrew ROMs. "
+        "Download straight from each project's GitHub release or build it from source, with no app store or game store. "
+        f"Releases checked {today}.")
+pp = db['pocketports']
+foot = (f"Releases and stars from the GitHub API, checked {today}. Port list partly based on the "
+        f"<a href=\"https://github.com/suiyecc/pocketports-catalog\">PocketPorts catalog</a> (reviewed {pp['reviewed']}), "
+        "used under <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a>, with additions. "
+        "Cover images from Wikipedia (linked on each game) or the project's GitHub card. Games and trademarks belong to their owners; "
+        "no game data is hosted here. <a href=\"https://github.com/7inh/game-ports\">Source on GitHub</a>.")
 html = (D / 'template.html').read_text()
-html = html.replace('__DATA__', json.dumps(out, ensure_ascii=False).replace('</', '<\\/')).replace('__LEDE__', lede).replace('__DATE__', today).replace('__N__', str(n))
-(D / 'index.html').write_text(html)
-print(n, ported, sum(1 for g in out if g.get('l')), sum(1 for g in out if g.get('a')), sum(1 for g in out if g.get('i')))
+html = html.replace('__DATA__', json.dumps(db, ensure_ascii=False).replace('</', '<\\/')).replace('__LEDE__', lede).replace('__FOOT__', foot)
+(D / 'site' / 'index.html').write_text(html)
+print(len(gl), 'games', n_proj, 'projects')

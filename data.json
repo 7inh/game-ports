@@ -1,0 +1,1947 @@
+{
+ "games": [
+  {
+   "repo": "HarbourMasters/Shipwright",
+   "n": "Ship of Harkinian",
+   "orig": "The Legend of Zelda: Ocarina of Time",
+   "sys": "N64",
+   "kind": "decomp",
+   "data": "Your own Ocarina of Time N64 ROM (.z64); the app converts it to an .o2r data file on first launch.",
+   "desc": "",
+   "stars": 6228,
+   "lic": "NOASSERTION",
+   "pushed": "2026-12-09",
+   "archived": false,
+   "doc": "https://github.com/HarbourMasters/Shipwright/blob/develop/docs/BUILDING.md",
+   "rel": {
+    "tag": "9.3.2",
+    "date": "2026-12-07",
+    "u": "https://github.com/HarbourMasters/Shipwright/releases/tag/9.3.2",
+    "pre": false
+   },
+   "l": {
+    "n": "SoH-Dewey-Charlie.appimage",
+    "u": "https://github.com/HarbourMasters/Shipwright/releases/download/9.3.2/SoH-Dewey-Charlie.appimage"
+   },
+   "img": null
+  },
+  {
+   "repo": "2ship2harkinian/2ship2harkinian",
+   "n": "2 Ship 2 Harkinian",
+   "orig": "The Legend of Zelda: Majora's Mask",
+   "sys": "N64",
+   "kind": "decomp",
+   "data": "Your own Majora's Mask US N64 ROM (.z64).",
+   "desc": "",
+   "stars": 2572,
+   "lic": "CC0-1.0",
+   "pushed": "2026-12-01",
+   "archived": false,
+   "doc": "https://github.com/2ship2harkinian/2ship2harkinian/blob/develop/docs/BUILDING.md",
+   "rel": {
+    "tag": "5.0.1",
+    "date": "2026-08-25",
+    "u": "https://github.com/2ship2harkinian/2ship2harkinian/releases/tag/5.0.1",
+    "pre": false
+   },
+   "l": {
+    "n": "2Ship-Battler-Bravo-Linux.zip",
+    "u": "https://github.com/2ship2harkinian/2ship2harkinian/releases/download/5.0.1/2Ship-Battler-Bravo-Linux.zip"
+   },
+   "img": null
+  },
+  {
+   "repo": "HarbourMasters/Starship",
+   "n": "Starship",
+   "orig": "Star Fox 64",
+   "sys": "N64",
+   "kind": "decomp",
+   "data": "Your own Star Fox 64 US 1.1 N64 ROM (.z64).",
+   "desc": "SF64 PC Port",
+   "stars": 2166,
+   "lic": "CC0-1.0",
+   "pushed": "2026-09-15",
+   "archived": false,
+   "doc": "https://github.com/HarbourMasters/Starship/blob/main/docs/BUILDING.md",
+   "rel": {
+    "tag": "v2.0.0",
+    "date": "2025-05-25",
+    "u": "https://github.com/HarbourMasters/Starship/releases/tag/v2.0.0",
+    "pre": false
+   },
+   "l": {
+    "n": "Starship-Barnard-Alfa-Linux.zip",
+    "u": "https://github.com/HarbourMasters/Starship/releases/download/v2.0.0/Starship-Barnard-Alfa-Linux.zip"
+   },
+   "img": null
+  },
+  {
+   "repo": "HarbourMasters/SpaghettiKart",
+   "n": "SpaghettiKart",
+   "orig": "Mario Kart 64",
+   "sys": "N64",
+   "kind": "decomp",
+   "data": "Your own Mario Kart 64 US N64 ROM (.z64).",
+   "desc": "I have spaghetti, now i just need a kart",
+   "stars": 2523,
+   "lic": null,
+   "pushed": "2026-10-22",
+   "archived": false,
+   "doc": "https://github.com/HarbourMasters/SpaghettiKart/blob/main/docs/BUILDING.md",
+   "rel": {
+    "tag": "1.0.0",
+    "date": "2026-02-25",
+    "u": "https://github.com/HarbourMasters/SpaghettiKart/releases/tag/1.0.0",
+    "pre": false
+   },
+   "l": {
+    "n": "spaghetti-linux.zip",
+    "u": "https://github.com/HarbourMasters/SpaghettiKart/releases/download/1.0.0/spaghetti-linux.zip"
+   },
+   "img": null
+  },
+  {
+   "repo": "coop-deluxe/sm64coopdx",
+   "n": "sm64coopdx",
+   "orig": "Super Mario 64",
+   "sys": "N64",
+   "kind": "decomp",
+   "data": "Your own Super Mario 64 US N64 ROM (.z64), chosen on first launch.",
+   "desc": "An official continuation of https://github.com/djoslin0/sm64ex-coop on sm64coopdx for the enhancements and progress it already has.",
+   "stars": 1585,
+   "lic": null,
+   "pushed": "2026-12-06",
+   "archived": false,
+   "doc": "https://github.com/coop-deluxe/sm64coopdx#readme",
+   "rel": {
+    "tag": "v1.5.1",
+    "date": "2026-06-01",
+    "u": "https://github.com/coop-deluxe/sm64coopdx/releases/tag/v1.5.1",
+    "pre": false
+   },
+   "l": {
+    "n": "sm64coopdx_Linux.zip",
+    "u": "https://github.com/coop-deluxe/sm64coopdx/releases/download/v1.5.1/sm64coopdx_Linux.zip"
+   },
+   "img": null
+  },
+  {
+   "repo": "sm64pc/sm64ex",
+   "n": "sm64ex",
+   "orig": "Super Mario 64",
+   "sys": "N64",
+   "kind": "decomp",
+   "data": "Your own Super Mario 64 ROM placed as baserom.us.z64 before building.",
+   "desc": "Fork of https://github.com/sm64-port/sm64-port with additional features.",
+   "stars": 1895,
+   "lic": null,
+   "pushed": "2024-12-17",
+   "archived": false,
+   "doc": "https://github.com/sm64pc/sm64ex#readme",
+   "img": null
+  },
+  {
+   "repo": "perfect-dark-pc-port/perfect_dark",
+   "n": "Perfect Dark port",
+   "orig": "Perfect Dark",
+   "sys": "N64",
+   "kind": "decomp",
+   "data": "Your own Perfect Dark NTSC 1.1 ROM (.z64) in the data folder.",
+   "desc": "work in progress port of n64decomp/perfect_dark to modern platforms",
+   "stars": 2130,
+   "lic": "MIT",
+   "pushed": "2026-10-27",
+   "archived": false,
+   "doc": "https://github.com/perfect-dark-pc-port/perfect_dark#readme",
+   "rel": {
+    "tag": "ci-dev-build",
+    "date": "2024-05-14",
+    "u": "https://github.com/perfect-dark-pc-port/perfect_dark/releases/tag/ci-dev-build",
+    "pre": false
+   },
+   "l": {
+    "n": "pd-x86_64-linux.tar.gz",
+    "u": "https://github.com/perfect-dark-pc-port/perfect_dark/releases/download/ci-dev-build/pd-x86_64-linux.tar.gz"
+   },
+   "img": null
+  },
+  {
+   "repo": "snesrev/zelda3",
+   "n": "zelda3",
+   "orig": "The Legend of Zelda: A Link to the Past",
+   "sys": "SNES",
+   "kind": "decomp",
+   "data": "Your own A Link to the Past US ROM (.sfc) to extract assets.",
+   "desc": "",
+   "stars": 5053,
+   "lic": "NOASSERTION",
+   "pushed": "2026-10-02",
+   "archived": false,
+   "doc": "https://github.com/snesrev/zelda3/blob/master/BUILDING.md",
+   "rel": {
+    "tag": "v0.3",
+    "date": "2023-08-17",
+    "u": "https://github.com/snesrev/zelda3/releases/tag/v0.3",
+    "pre": false
+   },
+   "img": null
+  },
+  {
+   "repo": "snesrev/sm",
+   "n": "sm",
+   "orig": "Super Metroid",
+   "sys": "SNES",
+   "kind": "decomp",
+   "data": "Your own Super Metroid US ROM (.sfc).",
+   "desc": "early version",
+   "stars": 563,
+   "lic": "NOASSERTION",
+   "pushed": "2023-08-21",
+   "archived": false,
+   "doc": "https://github.com/snesrev/sm/blob/main/BUILDING.md",
+   "img": null
+  },
+  {
+   "repo": "isledecomp/isle-portable",
+   "n": "isle-portable",
+   "orig": "Lego Island",
+   "sys": "PC",
+   "kind": "decomp",
+   "data": "Files from your own LEGO Island CD.",
+   "desc": "A portable version of LEGO Island (1997)",
+   "stars": 1109,
+   "lic": "LGPL-3.0",
+   "pushed": "2026-12-09",
+   "archived": false,
+   "doc": "https://github.com/isledecomp/isle-portable#readme",
+   "rel": {
+    "tag": "continuous",
+    "date": "2026-12-09",
+    "u": "https://github.com/isledecomp/isle-portable/releases/tag/continuous",
+    "pre": false
+   },
+   "l": {
+    "n": "Isle_Portable-x86_64.AppImage",
+    "u": "https://github.com/isledecomp/isle-portable/releases/download/continuous/Isle_Portable-x86_64.AppImage"
+   },
+   "a": {
+    "n": "app-release.apk",
+    "u": "https://github.com/isledecomp/isle-portable/releases/download/continuous/app-release.apk"
+   },
+   "i": {
+    "n": "isle-0.1-iOS-arm64.ipa",
+    "u": "https://github.com/isledecomp/isle-portable/releases/download/continuous/isle-0.1-iOS-arm64.ipa"
+   },
+   "img": "img/isledecomp-isle-portable.jpg"
+  },
+  {
+   "repo": "open-goal/jak-project",
+   "n": "OpenGOAL",
+   "orig": "Jak and Daxter: The Precursor Legacy",
+   "sys": "PS2",
+   "kind": "port",
+   "data": "An ISO dumped from your own Jak and Daxter PS2 disc.",
+   "desc": "Reviving the language that brought us the Jak & Daxter Series",
+   "stars": 3690,
+   "lic": "ISC",
+   "pushed": "2026-12-08",
+   "archived": false,
+   "doc": "https://github.com/open-goal/jak-project#readme",
+   "rel": {
+    "tag": "v0.3.9",
+    "date": "2026-10-15",
+    "u": "https://github.com/open-goal/jak-project/releases/tag/v0.3.9",
+    "pre": false
+   },
+   "l": {
+    "n": "opengoal-linux-v0.3.9.tar.gz",
+    "u": "https://github.com/open-goal/jak-project/releases/download/v0.3.9/opengoal-linux-v0.3.9.tar.gz"
+   },
+   "img": "img/open-goal-jak-project.jpg"
+  },
+  {
+   "repo": "RSDKModding/RSDKv5-Decompilation",
+   "n": "RSDKv5 decompilation",
+   "orig": "Sonic Mania",
+   "sys": "PC",
+   "kind": "decomp",
+   "data": "Data.rsdk from your own copy of Sonic Mania.",
+   "desc": "A complete decompilation of Retro Engine (v5)",
+   "stars": 590,
+   "lic": "NOASSERTION",
+   "pushed": "2026-11-08",
+   "archived": false,
+   "doc": "https://github.com/RSDKModding/RSDKv5-Decompilation#readme",
+   "rel": {
+    "tag": "v1.1.1",
+    "date": "2025-11-01",
+    "u": "https://github.com/RSDKModding/RSDKv5-Decompilation/releases/tag/v1.1.1",
+    "pre": false
+   },
+   "l": {
+    "n": "v5-linux.zip",
+    "u": "https://github.com/RSDKModding/RSDKv5-Decompilation/releases/download/v1.1.1/v5-linux.zip"
+   },
+   "a": {
+    "n": "v5-android.zip",
+    "u": "https://github.com/RSDKModding/RSDKv5-Decompilation/releases/download/v1.1.1/v5-android.zip"
+   },
+   "img": "img/rsdkmodding-rsdkv5-decompilation.jpg"
+  },
+  {
+   "repo": "RSDKModding/RSDKv4-Decompilation",
+   "n": "RSDKv4 decompilation",
+   "orig": "Sonic the Hedgehog",
+   "sys": "Mobile",
+   "kind": "decomp",
+   "data": "Data.rsdk from your own Sonic 1 or Sonic 2 (2013 remaster).",
+   "desc": "A complete decompilation of Sonic 1 & Sonic 2 (2013) & Retro Engine (v4)",
+   "stars": 1171,
+   "lic": "NOASSERTION",
+   "pushed": "2026-11-28",
+   "archived": false,
+   "doc": "https://github.com/RSDKModding/RSDKv4-Decompilation#readme",
+   "rel": {
+    "tag": "1.3.3",
+    "date": "2025-11-02",
+    "u": "https://github.com/RSDKModding/RSDKv4-Decompilation/releases/tag/1.3.3",
+    "pre": false
+   },
+   "l": {
+    "n": "v4-linux.zip",
+    "u": "https://github.com/RSDKModding/RSDKv4-Decompilation/releases/download/1.3.3/v4-linux.zip"
+   },
+   "a": {
+    "n": "v4-android.zip",
+    "u": "https://github.com/RSDKModding/RSDKv4-Decompilation/releases/download/1.3.3/v4-android.zip"
+   },
+   "img": "img/rsdkmodding-rsdkv4-decompilation.jpg"
+  },
+  {
+   "repo": "RSDKModding/RSDKv3-Decompilation",
+   "n": "RSDKv3 decompilation",
+   "orig": "Sonic CD",
+   "sys": "Mobile",
+   "kind": "decomp",
+   "data": "Data.rsdk from your own Sonic CD (2011 remaster).",
+   "desc": "A Full Decompilation of Sonic CD (2011) & Retro Engine (v3) ",
+   "stars": 729,
+   "lic": "NOASSERTION",
+   "pushed": "2026-10-26",
+   "archived": false,
+   "doc": "https://github.com/RSDKModding/RSDKv3-Decompilation#readme",
+   "rel": {
+    "tag": "1.3.3",
+    "date": "2025-11-02",
+    "u": "https://github.com/RSDKModding/RSDKv3-Decompilation/releases/tag/1.3.3",
+    "pre": false
+   },
+   "l": {
+    "n": "v3-linux.zip",
+    "u": "https://github.com/RSDKModding/RSDKv3-Decompilation/releases/download/1.3.3/v3-linux.zip"
+   },
+   "a": {
+    "n": "v3-android.zip",
+    "u": "https://github.com/RSDKModding/RSDKv3-Decompilation/releases/download/1.3.3/v3-android.zip"
+   },
+   "img": null
+  },
+  {
+   "repo": "k4zmu2a/SpaceCadetPinball",
+   "n": "Space Cadet Pinball",
+   "orig": "Full Tilt! Pinball",
+   "sys": "PC",
+   "kind": "decomp",
+   "data": "PINBALL.DAT and sound files from Windows XP / Full Tilt! Pinball.",
+   "desc": "Decompilation of 3D Pinball for Windows – Space Cadet",
+   "stars": 4828,
+   "lic": "MIT",
+   "pushed": "2024-08-21",
+   "archived": false,
+   "doc": "https://github.com/k4zmu2a/SpaceCadetPinball#readme",
+   "rel": {
+    "tag": "Release_2.1.0",
+    "date": "2023-10-16",
+    "u": "https://github.com/k4zmu2a/SpaceCadetPinball/releases/tag/Release_2.1.0",
+    "pre": false
+   },
+   "img": null
+  },
+  {
+   "repo": "alexbatalov/fallout2-ce",
+   "n": "Fallout 2 CE",
+   "orig": "Fallout 2",
+   "sys": "PC",
+   "kind": "decomp",
+   "data": "master.dat, critter.dat, patch000.dat and data/ from your own Fallout 2.",
+   "desc": "Fallout 2 for modern operating systems",
+   "stars": 2540,
+   "lic": "NOASSERTION",
+   "pushed": "2025-02-17",
+   "archived": false,
+   "doc": "https://github.com/alexbatalov/fallout2-ce#readme",
+   "rel": {
+    "tag": "v1.3.0",
+    "date": "2024-04-21",
+    "u": "https://github.com/alexbatalov/fallout2-ce/releases/tag/v1.3.0",
+    "pre": false
+   },
+   "l": {
+    "n": "fallout2-ce-linux-x64.tar.gz",
+    "u": "https://github.com/alexbatalov/fallout2-ce/releases/download/v1.3.0/fallout2-ce-linux-x64.tar.gz"
+   },
+   "a": {
+    "n": "fallout2-ce-android.apk",
+    "u": "https://github.com/alexbatalov/fallout2-ce/releases/download/v1.3.0/fallout2-ce-android.apk"
+   },
+   "i": {
+    "n": "fallout2-ce-ios.ipa",
+    "u": "https://github.com/alexbatalov/fallout2-ce/releases/download/v1.3.0/fallout2-ce-ios.ipa"
+   },
+   "img": null
+  },
+  {
+   "repo": "alexbatalov/fallout1-ce",
+   "n": "Fallout CE",
+   "orig": "Fallout",
+   "sys": "PC",
+   "kind": "decomp",
+   "data": "master.dat, critter.dat and data/ from your own Fallout.",
+   "desc": "Fallout for modern operating systems",
+   "stars": 3017,
+   "lic": "NOASSERTION",
+   "pushed": "2025-01-15",
+   "archived": false,
+   "doc": "https://github.com/alexbatalov/fallout1-ce#readme",
+   "rel": {
+    "tag": "v1.1.0",
+    "date": "2024-03-03",
+    "u": "https://github.com/alexbatalov/fallout1-ce/releases/tag/v1.1.0",
+    "pre": false
+   },
+   "l": {
+    "n": "fallout-ce-linux-x64.tar.gz",
+    "u": "https://github.com/alexbatalov/fallout1-ce/releases/download/v1.1.0/fallout-ce-linux-x64.tar.gz"
+   },
+   "a": {
+    "n": "fallout-ce-android.apk",
+    "u": "https://github.com/alexbatalov/fallout1-ce/releases/download/v1.1.0/fallout-ce-android.apk"
+   },
+   "i": {
+    "n": "fallout-ce-ios.ipa",
+    "u": "https://github.com/alexbatalov/fallout1-ce/releases/download/v1.1.0/fallout-ce-ios.ipa"
+   },
+   "img": null
+  },
+  {
+   "repo": "diasurgical/DevilutionX",
+   "n": "DevilutionX",
+   "orig": "Diablo",
+   "sys": "PC",
+   "kind": "decomp",
+   "data": "DIABDAT.MPQ from your own Diablo, or the free shareware spawn.mpq.",
+   "desc": "Diablo build for modern operating systems",
+   "stars": 10089,
+   "lic": "NOASSERTION",
+   "pushed": "2026-12-09",
+   "archived": false,
+   "doc": "https://github.com/diasurgical/DevilutionX/blob/master/docs/building.md",
+   "rel": {
+    "tag": "1.5.5",
+    "date": "2025-10-30",
+    "u": "https://github.com/diasurgical/DevilutionX/releases/tag/1.5.5",
+    "pre": false
+   },
+   "l": {
+    "n": "devilutionx-linux-x86_64.appimage",
+    "u": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.5/devilutionx-linux-x86_64.appimage"
+   },
+   "a": {
+    "n": "devilutionx-android.apk",
+    "u": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.5/devilutionx-android.apk"
+   },
+   "i": {
+    "n": "devilutionx-iOS.ipa",
+    "u": "https://github.com/diasurgical/DevilutionX/releases/download/1.5.5/devilutionx-iOS.ipa"
+   },
+   "img": null
+  },
+  {
+   "repo": "OpenMW/openmw",
+   "n": "OpenMW",
+   "orig": "The Elder Scrolls III: Morrowind",
+   "sys": "PC",
+   "kind": "port",
+   "data": "Data Files from your own Morrowind install.",
+   "desc": "OpenMW is an open-source open-world RPG game engine that supports playing Morrowind. Main repo and issue tracker can be found here: https://gitlab.com/OpenMW/openmw/",
+   "stars": 6828,
+   "lic": "GPL-3.0",
+   "pushed": "2026-12-09",
+   "archived": false,
+   "doc": "https://github.com/OpenMW/openmw#readme",
+   "rel": {
+    "tag": "openmw-0.51.0",
+    "date": "2026-06-19",
+    "u": "https://github.com/OpenMW/openmw/releases/tag/openmw-0.51.0",
+    "pre": false
+   },
+   "l": {
+    "n": "openmw-0.51.0-Linux-64Bit.tar.gz",
+    "u": "https://github.com/OpenMW/openmw/releases/download/openmw-0.51.0/openmw-0.51.0-Linux-64Bit.tar.gz"
+   },
+   "img": null
+  },
+  {
+   "repo": "Interkarma/daggerfall-unity",
+   "n": "Daggerfall Unity",
+   "orig": "The Elder Scrolls II: Daggerfall",
+   "sys": "PC",
+   "kind": "port",
+   "data": "Daggerfall data files (the original game is freeware from Bethesda).",
+   "desc": "Open source recreation of Daggerfall in the Unity engine",
+   "stars": 3610,
+   "lic": "MIT",
+   "pushed": "2026-11-13",
+   "archived": false,
+   "doc": "https://github.com/Interkarma/daggerfall-unity#readme",
+   "rel": {
+    "tag": "v1.1.1-cve-2025",
+    "date": "2025-10-05",
+    "u": "https://github.com/Interkarma/daggerfall-unity/releases/tag/v1.1.1-cve-2025",
+    "pre": false
+   },
+   "l": {
+    "n": "dfu_linux_64bit-v1.1.1.zip",
+    "u": "https://github.com/Interkarma/daggerfall-unity/releases/download/v1.1.1-cve-2025/dfu_linux_64bit-v1.1.1.zip"
+   },
+   "img": null
+  },
+  {
+   "repo": "OpenRCT2/OpenRCT2",
+   "n": "OpenRCT2",
+   "orig": "RollerCoaster Tycoon 2",
+   "sys": "PC",
+   "kind": "port",
+   "data": "Your own RollerCoaster Tycoon 2 install (RCT1 optional).",
+   "desc": "An open source re-implementation of RollerCoaster Tycoon 2 🎢",
+   "stars": 16671,
+   "lic": "GPL-3.0",
+   "pushed": "2026-12-08",
+   "archived": false,
+   "doc": "https://github.com/OpenRCT2/OpenRCT2#readme",
+   "rel": {
+    "tag": "v0.5.8",
+    "date": "2026-12-06",
+    "u": "https://github.com/OpenRCT2/OpenRCT2/releases/tag/v0.5.8",
+    "pre": false
+   },
+   "l": {
+    "n": "OpenRCT2-v0.5.8-linux-x86_64.AppImage",
+    "u": "https://github.com/OpenRCT2/OpenRCT2/releases/download/v0.5.8/OpenRCT2-v0.5.8-linux-x86_64.AppImage"
+   },
+   "a": {
+    "n": "OpenRCT2-v0.5.8-android.apk",
+    "u": "https://github.com/OpenRCT2/OpenRCT2/releases/download/v0.5.8/OpenRCT2-v0.5.8-android.apk"
+   },
+   "img": null
+  },
+  {
+   "repo": "OpenLoco/OpenLoco",
+   "n": "OpenLoco",
+   "orig": "Chris Sawyer's Locomotion",
+   "sys": "PC",
+   "kind": "port",
+   "data": "Your own Chris Sawyer's Locomotion install.",
+   "desc": "An open source re-implementation of Chris Sawyer's Locomotion",
+   "stars": 1985,
+   "lic": "MIT",
+   "pushed": "2026-12-08",
+   "archived": false,
+   "doc": "https://github.com/OpenLoco/OpenLoco#readme",
+   "rel": {
+    "tag": "v26.12",
+    "date": "2026-12-06",
+    "u": "https://github.com/OpenLoco/OpenLoco/releases/tag/v26.12",
+    "pre": false
+   },
+   "l": {
+    "n": "OpenLoco-v26.12-linux-x64.AppImage",
+    "u": "https://github.com/OpenLoco/OpenLoco/releases/download/v26.12/OpenLoco-v26.12-linux-x64.AppImage"
+   },
+   "img": null
+  },
+  {
+   "repo": "OpenTTD/OpenTTD",
+   "n": "OpenTTD",
+   "orig": "Transport Tycoon Deluxe",
+   "sys": "PC",
+   "kind": "port",
+   "data": "",
+   "desc": "OpenTTD is an open source simulation game based upon Transport Tycoon Deluxe",
+   "stars": 8575,
+   "lic": "NOASSERTION",
+   "pushed": "2026-12-08",
+   "archived": false,
+   "doc": "https://github.com/OpenTTD/OpenTTD/blob/master/COMPILING.md",
+   "rel": {
+    "tag": "16.0-RC3",
+    "date": "2026-12-08",
+    "u": "https://github.com/OpenTTD/OpenTTD/releases/tag/16.0-RC3",
+    "pre": true
+   },
+   "img": null
+  },
+  {
+   "repo": "ihhub/fheroes2",
+   "n": "fheroes2",
+   "orig": "Heroes of Might and Magic II",
+   "sys": "PC",
+   "kind": "port",
+   "data": "Your own Heroes II data, or the free demo the installer can download.",
+   "desc": "fheroes2 is a recreation of Heroes of Might and Magic II game engine",
+   "stars": 3751,
+   "lic": "GPL-2.0",
+   "pushed": "2026-12-07",
+   "archived": false,
+   "doc": "https://github.com/ihhub/fheroes2/blob/master/docs/INSTALL.md",
+   "rel": {
+    "tag": "1.1.18",
+    "date": "2026-11-08",
+    "u": "https://github.com/ihhub/fheroes2/releases/tag/1.1.18",
+    "pre": false
+   },
+   "l": {
+    "n": "fheroes2_ubuntu_x86-64_SDL2.zip",
+    "u": "https://github.com/ihhub/fheroes2/releases/download/1.1.18/fheroes2_ubuntu_x86-64_SDL2.zip"
+   },
+   "a": {
+    "n": "fheroes2_android.zip",
+    "u": "https://github.com/ihhub/fheroes2/releases/download/1.1.18/fheroes2_android.zip"
+   },
+   "img": null
+  },
+  {
+   "repo": "bvschaik/julius",
+   "n": "Julius",
+   "orig": "Caesar III",
+   "sys": "PC",
+   "kind": "port",
+   "data": "Your own Caesar III install.",
+   "desc": "An open source re-implementation of Caesar III",
+   "stars": 3468,
+   "lic": "AGPL-3.0",
+   "pushed": "2026-11-29",
+   "archived": false,
+   "doc": "https://github.com/bvschaik/julius/blob/master/doc/BUILDING.md",
+   "rel": {
+    "tag": "v1.8.0",
+    "date": "2025-07-31",
+    "u": "https://github.com/bvschaik/julius/releases/tag/v1.8.0",
+    "pre": false
+   },
+   "l": {
+    "n": "julius-1.8.0-linux.AppImage",
+    "u": "https://github.com/bvschaik/julius/releases/download/v1.8.0/julius-1.8.0-linux.AppImage"
+   },
+   "a": {
+    "n": "julius-1.8.0-android.apk",
+    "u": "https://github.com/bvschaik/julius/releases/download/v1.8.0/julius-1.8.0-android.apk"
+   },
+   "img": null
+  },
+  {
+   "repo": "Keriew/augustus",
+   "n": "Augustus",
+   "orig": "Caesar III",
+   "sys": "PC",
+   "kind": "port",
+   "data": "Your own Caesar III install.",
+   "desc": "An open source re-implementation of Caesar III",
+   "stars": 2168,
+   "lic": "AGPL-3.0",
+   "pushed": "2026-12-02",
+   "archived": false,
+   "doc": "https://github.com/Keriew/augustus/blob/master/doc/BUILDING.md",
+   "rel": {
+    "tag": "v4.0.0",
+    "date": "2023-12-28",
+    "u": "https://github.com/Keriew/augustus/releases/tag/v4.0.0",
+    "pre": false
+   },
+   "l": {
+    "n": "augustus-4.0.0-linux.AppImage",
+    "u": "https://github.com/Keriew/augustus/releases/download/v4.0.0/augustus-4.0.0-linux.AppImage"
+   },
+   "a": {
+    "n": "augustus-4.0.0-android.apk",
+    "u": "https://github.com/Keriew/augustus/releases/download/v4.0.0/augustus-4.0.0-android.apk"
+   },
+   "img": null
+  },
+  {
+   "repo": "OpenXcom/OpenXcom",
+   "n": "OpenXcom",
+   "orig": "UFO: Enemy Unknown",
+   "sys": "PC",
+   "kind": "port",
+   "data": "Your own UFO: Enemy Unknown / X-COM files (TFTD optional).",
+   "desc": "Open-source clone of the original X-Com 👽",
+   "stars": 2266,
+   "lic": "GPL-3.0",
+   "pushed": "2026-09-28",
+   "archived": false,
+   "doc": "https://github.com/OpenXcom/OpenXcom#readme",
+   "img": null
+  },
+  {
+   "repo": "CorsixTH/CorsixTH",
+   "n": "CorsixTH",
+   "orig": "Theme Hospital",
+   "sys": "PC",
+   "kind": "port",
+   "data": "Your own Theme Hospital files, or the free demo.",
+   "desc": "Open source clone of Theme Hospital",
+   "stars": 4769,
+   "lic": "NOASSERTION",
+   "pushed": "2026-12-08",
+   "archived": false,
+   "doc": "https://github.com/CorsixTH/CorsixTH#readme",
+   "rel": {
+    "tag": "v0.70.3",
+    "date": "2026-11-22",
+    "u": "https://github.com/CorsixTH/CorsixTH/releases/tag/v0.70.3",
+    "pre": false
+   },
+   "l": {
+    "n": "CorsixTH-v0.70.3-x86_64.AppImage",
+    "u": "https://github.com/CorsixTH/CorsixTH/releases/download/v0.70.3/CorsixTH-v0.70.3-x86_64.AppImage"
+   },
+   "img": "img/corsixth-corsixth.jpg"
+  },
+  {
+   "repo": "OpenRA/OpenRA",
+   "n": "OpenRA",
+   "orig": "Command & Conquer: Red Alert",
+   "sys": "PC",
+   "kind": "port",
+   "data": "Nothing: OpenRA downloads the freeware C&C / Red Alert content for you.",
+   "desc": "Open Source real-time strategy game engine for early Westwood games such as Command & Conquer: Red Alert written in C# using SDL and OpenGL. Runs on Windows, Linux, *BSD and Mac OS X.",
+   "stars": 17957,
+   "lic": "GPL-3.0",
+   "pushed": "2026-11-22",
+   "archived": false,
+   "doc": "https://github.com/OpenRA/OpenRA/blob/bleed/INSTALL.md",
+   "rel": {
+    "tag": "release-20250330",
+    "date": "2025-03-30",
+    "u": "https://github.com/OpenRA/OpenRA/releases/tag/release-20250330",
+    "pre": false
+   },
+   "l": {
+    "n": "OpenRA-Dune-2000-x86_64.AppImage",
+    "u": "https://github.com/OpenRA/OpenRA/releases/download/release-20250330/OpenRA-Dune-2000-x86_64.AppImage"
+   },
+   "img": null
+  },
+  {
+   "repo": "TheAssemblyArmada/Vanilla-Conquer",
+   "n": "Vanilla Conquer",
+   "orig": "Command & Conquer",
+   "sys": "PC",
+   "kind": "port",
+   "data": "The freeware C&C / Red Alert .MIX data files.",
+   "desc": "Vanilla Conquer provides clean, cross-platform builds of the C&C Remastered Collection and the standalone legacy games.",
+   "stars": 480,
+   "lic": "NOASSERTION",
+   "pushed": "2026-11-18",
+   "archived": false,
+   "doc": "https://github.com/TheAssemblyArmada/Vanilla-Conquer#readme",
+   "rel": {
+    "tag": "latest",
+    "date": "2026-11-18",
+    "u": "https://github.com/TheAssemblyArmada/Vanilla-Conquer/releases/tag/latest",
+    "pre": true
+   },
+   "l": {
+    "n": "vanilla-conquer-internal-linux-clang-ubuntu-22.04-x86_64-9103a8e.zip",
+    "u": "https://github.com/TheAssemblyArmada/Vanilla-Conquer/releases/download/latest/vanilla-conquer-internal-linux-clang-ubuntu-22.04-x86_64-9103a8e.zip"
+   },
+   "img": null
+  },
+  {
+   "repo": "gemrb/gemrb",
+   "n": "GemRB",
+   "orig": "Baldur's Gate",
+   "sys": "PC",
+   "kind": "port",
+   "data": "Your own Baldur's Gate, Icewind Dale, Planescape: Torment or BG2 install.",
+   "desc": "GemRB is a portable open-source implementation of Bioware’s Infinity Engine.",
+   "stars": 1279,
+   "lic": "GPL-2.0",
+   "pushed": "2026-12-07",
+   "archived": false,
+   "doc": "https://github.com/gemrb/gemrb/blob/master/INSTALL",
+   "rel": {
+    "tag": "v0.9.5",
+    "date": "2026-03-23",
+    "u": "https://github.com/gemrb/gemrb/releases/tag/v0.9.5",
+    "pre": false
+   },
+   "img": null
+  },
+  {
+   "repo": "exult/exult",
+   "n": "Exult",
+   "orig": "Ultima VII: The Black Gate",
+   "sys": "PC",
+   "kind": "port",
+   "data": "Your own Ultima VII data files.",
+   "desc": "Exult is a project to recreate Ultima 7 for modern operating systems, using the game's original plot, data, and graphics files.",
+   "stars": 715,
+   "lic": "GPL-2.0",
+   "pushed": "2026-12-08",
+   "archived": false,
+   "doc": "https://github.com/exult/exult/blob/master/INSTALL",
+   "rel": {
+    "tag": "snapshot-v1.13.1.20261208",
+    "date": "2026-12-08",
+    "u": "https://github.com/exult/exult/releases/tag/snapshot-v1.13.1.20261208",
+    "pre": true
+   },
+   "a": {
+    "n": "exult-snapshot-signed.apk",
+    "u": "https://github.com/exult/exult/releases/download/snapshot-v1.13.1.20261208/exult-snapshot-signed.apk"
+   },
+   "img": null
+  },
+  {
+   "repo": "Return-To-The-Roots/s25client",
+   "n": "Return to the Roots",
+   "orig": "The Settlers II",
+   "sys": "PC",
+   "kind": "port",
+   "data": "DATA and GFX folders from your own Settlers II Gold.",
+   "desc": "Return To The Roots (Settlers II(R) Clone)",
+   "stars": 607,
+   "lic": "GPL-2.0",
+   "pushed": "2026-11-30",
+   "archived": false,
+   "doc": "https://github.com/Return-To-The-Roots/s25client#readme",
+   "rel": {
+    "tag": "v0.9.5",
+    "date": "2022-02-28",
+    "u": "https://github.com/Return-To-The-Roots/s25client/releases/tag/v0.9.5",
+    "pre": false
+   },
+   "img": null
+  },
+  {
+   "repo": "OpenDUNE/OpenDUNE",
+   "n": "OpenDUNE",
+   "orig": "Dune II",
+   "sys": "PC",
+   "kind": "port",
+   "data": "Your own Dune II 1.07 data files.",
+   "desc": "DUNE, REINVENTED",
+   "stars": 1705,
+   "lic": "GPL-2.0",
+   "pushed": "2026-11-28",
+   "archived": false,
+   "doc": "https://github.com/OpenDUNE/OpenDUNE#readme",
+   "rel": {
+    "tag": "0.9",
+    "date": "2018-05-25",
+    "u": "https://github.com/OpenDUNE/OpenDUNE/releases/tag/0.9",
+    "pre": false
+   },
+   "img": null
+  },
+  {
+   "repo": "arx/ArxLibertatis",
+   "n": "Arx Libertatis",
+   "orig": "Arx Fatalis",
+   "sys": "PC",
+   "kind": "port",
+   "data": "Your own Arx Fatalis data, or the free demo.",
+   "desc": "Cross-platform port of Arx Fatalis, a first-person role-playing game",
+   "stars": 1126,
+   "lic": "GPL-3.0",
+   "pushed": "2024-08-22",
+   "archived": false,
+   "doc": "https://github.com/arx/ArxLibertatis#readme",
+   "rel": {
+    "tag": "1.2.1",
+    "date": "2022-04-10",
+    "u": "https://github.com/arx/ArxLibertatis/releases/tag/1.2.1",
+    "pre": false
+   },
+   "l": {
+    "n": "arx-libertatis-1.2.1-linux.tar.xz",
+    "u": "https://github.com/arx/ArxLibertatis/releases/download/1.2.1/arx-libertatis-1.2.1-linux.tar.xz"
+   },
+   "img": null
+  },
+  {
+   "repo": "ioquake/ioq3",
+   "n": "ioquake3",
+   "orig": "Quake III Arena",
+   "sys": "PC",
+   "kind": "port",
+   "data": "pak0.pk3 from your own Quake III Arena (or the free demo).",
+   "desc": "The ioquake3 community effort to continue supporting/developing id's Quake III Arena",
+   "stars": 2888,
+   "lic": "GPL-2.0",
+   "pushed": "2026-11-04",
+   "archived": false,
+   "doc": "https://github.com/ioquake/ioq3#readme",
+   "img": null
+  },
+  {
+   "repo": "yquake2/yquake2",
+   "n": "Yamagi Quake II",
+   "orig": "Quake II",
+   "sys": "PC",
+   "kind": "port",
+   "data": "pak0.pak from your own Quake II (or the free demo).",
+   "desc": "The Yamagi Quake II client",
+   "stars": 1022,
+   "lic": "NOASSERTION",
+   "pushed": "2026-12-03",
+   "archived": false,
+   "doc": "https://github.com/yquake2/yquake2/blob/master/doc/020_installation.md",
+   "img": "img/yquake2-yquake2.jpg"
+  },
+  {
+   "repo": "dhewm/dhewm3",
+   "n": "dhewm3",
+   "orig": "Doom 3",
+   "sys": "PC",
+   "kind": "port",
+   "data": "base/*.pk4 from your own Doom 3.",
+   "desc": "dhewm 3 (Doom3 sourceport) main repository",
+   "stars": 2216,
+   "lic": "GPL-3.0",
+   "pushed": "2026-11-09",
+   "archived": false,
+   "doc": "https://github.com/dhewm/dhewm3#readme",
+   "rel": {
+    "tag": "1.5.5",
+    "date": "2026-06-08",
+    "u": "https://github.com/dhewm/dhewm3/releases/tag/1.5.5",
+    "pre": false
+   },
+   "l": {
+    "n": "dhewm3-1.5.5_Linux_amd64.tar.gz",
+    "u": "https://github.com/dhewm/dhewm3/releases/download/1.5.5/dhewm3-1.5.5_Linux_amd64.tar.gz"
+   },
+   "img": null
+  },
+  {
+   "repo": "iortcw/iortcw",
+   "n": "iortcw",
+   "orig": "Return to Castle Wolfenstein",
+   "sys": "PC",
+   "kind": "port",
+   "data": "main/*.pk3 from your own Return to Castle Wolfenstein.",
+   "desc": "Merge of ioquake3 features and fixes into RTCW code bases",
+   "stars": 782,
+   "lic": "GPL-3.0",
+   "pushed": "2024-06-27",
+   "archived": false,
+   "doc": "https://github.com/iortcw/iortcw/blob/master/HOWTO-Build.txt",
+   "rel": {
+    "tag": "1.51c",
+    "date": "2019-03-16",
+    "u": "https://github.com/iortcw/iortcw/releases/tag/1.51c",
+    "pre": false
+   },
+   "l": {
+    "n": "iortcw-1.51c-linux-x86_64.zip",
+    "u": "https://github.com/iortcw/iortcw/releases/download/1.51c/iortcw-1.51c-linux-x86_64.zip"
+   },
+   "img": null
+  },
+  {
+   "repo": "JACoders/OpenJK",
+   "n": "OpenJK",
+   "orig": "Star Wars Jedi Knight: Jedi Academy",
+   "sys": "PC",
+   "kind": "port",
+   "data": "base/*.pk3 from your own Jedi Academy.",
+   "desc": "Community effort to maintain and improve Jedi Academy (SP & MP) + Jedi Outcast (SP only) released by Raven Software",
+   "stars": 2356,
+   "lic": "GPL-2.0",
+   "pushed": "2026-12-01",
+   "archived": false,
+   "doc": "https://github.com/JACoders/OpenJK#readme",
+   "rel": {
+    "tag": "latest",
+    "date": "2026-12-01",
+    "u": "https://github.com/JACoders/OpenJK/releases/tag/latest",
+    "pre": false
+   },
+   "l": {
+    "n": "OpenJK-linux-x86_64.tar.gz",
+    "u": "https://github.com/JACoders/OpenJK/releases/download/latest/OpenJK-linux-x86_64.tar.gz"
+   },
+   "img": null
+  },
+  {
+   "repo": "ZDoom/gzdoom",
+   "n": "GZDoom",
+   "orig": "Doom",
+   "sys": "PC",
+   "kind": "port",
+   "data": "A DOOM.WAD/DOOM2.WAD you own, or the free Freedoom WADs.",
+   "desc": "GZDoom is a feature centric port for all Doom engine games, based on ZDoom, adding an OpenGL renderer and powerful scripting capabilities",
+   "stars": 3134,
+   "lic": "GPL-3.0",
+   "pushed": "2026-08-10",
+   "archived": false,
+   "doc": "https://github.com/ZDoom/gzdoom#readme",
+   "rel": {
+    "tag": "g4.14.2",
+    "date": "2025-05-03",
+    "u": "https://github.com/ZDoom/gzdoom/releases/tag/g4.14.2",
+    "pre": false
+   },
+   "l": {
+    "n": "gzdoom_4.14.2_amd64.deb",
+    "u": "https://github.com/ZDoom/gzdoom/releases/download/g4.14.2/gzdoom_4.14.2_amd64.deb"
+   },
+   "img": null
+  },
+  {
+   "repo": "chocolate-doom/chocolate-doom",
+   "n": "Chocolate Doom",
+   "orig": "Doom",
+   "sys": "PC",
+   "kind": "port",
+   "data": "A Doom IWAD you own, or the free shareware DOOM1.WAD.",
+   "desc": "Chocolate Doom is a Doom source port that is minimalist and historically accurate.",
+   "stars": 2463,
+   "lic": "GPL-2.0",
+   "pushed": "2026-10-25",
+   "archived": false,
+   "doc": "https://github.com/chocolate-doom/chocolate-doom#readme",
+   "rel": {
+    "tag": "chocolate-doom-3.1.1",
+    "date": "2025-08-16",
+    "u": "https://github.com/chocolate-doom/chocolate-doom/releases/tag/chocolate-doom-3.1.1",
+    "pre": false
+   },
+   "img": null
+  },
+  {
+   "repo": "ZDoom/Raze",
+   "n": "Raze",
+   "orig": "Duke Nukem 3D",
+   "sys": "PC",
+   "kind": "port",
+   "data": "DUKE3D.GRP (or Blood / Shadow Warrior data) from your own copy.",
+   "desc": "Build engine port backed by GZDoom tech. Currently supports Duke Nukem 3D, Blood, Shadow Warrior, Redneck Rampage and Powerslave/Exhumed.",
+   "stars": 901,
+   "lic": null,
+   "pushed": "2026-11-01",
+   "archived": false,
+   "doc": "https://github.com/ZDoom/Raze#readme",
+   "rel": {
+    "tag": "1.11.0",
+    "date": "2025-02-22",
+    "u": "https://github.com/ZDoom/Raze/releases/tag/1.11.0",
+    "pre": false
+   },
+   "img": null
+  },
+  {
+   "repo": "dxx-rebirth/dxx-rebirth",
+   "n": "DXX-Rebirth",
+   "orig": "Descent",
+   "sys": "PC",
+   "kind": "port",
+   "data": "descent.hog/.pig from your own Descent 1 or 2 (or the free shareware).",
+   "desc": "Descent-Rebirth and Descent II-Rebirth",
+   "stars": 648,
+   "lic": "NOASSERTION",
+   "pushed": "2026-11-24",
+   "archived": false,
+   "doc": "https://github.com/dxx-rebirth/dxx-rebirth#readme",
+   "rel": {
+    "tag": "0.60.0-beta2",
+    "date": "2018-04-16",
+    "u": "https://github.com/dxx-rebirth/dxx-rebirth/releases/tag/0.60.0-beta2",
+    "pre": true
+   },
+   "img": null
+  },
+  {
+   "repo": "Aleph-One-Marathon/alephone",
+   "n": "Aleph One",
+   "orig": "Marathon",
+   "sys": "Mac",
+   "kind": "port",
+   "data": "Nothing: the Marathon trilogy scenarios are released free by Bungie.",
+   "desc": "Aleph One is the open source continuation of Bungie’s Marathon 2 game engine.",
+   "stars": 831,
+   "lic": "GPL-3.0",
+   "pushed": "2026-11-26",
+   "archived": false,
+   "doc": "https://github.com/Aleph-One-Marathon/alephone#readme",
+   "rel": {
+    "tag": "release-20260930",
+    "date": "2026-10-01",
+    "u": "https://github.com/Aleph-One-Marathon/alephone/releases/tag/release-20260930",
+    "pre": false
+   },
+   "l": {
+    "n": "AlephOne-20260930.flatpak",
+    "u": "https://github.com/Aleph-One-Marathon/alephone/releases/download/release-20260930/AlephOne-20260930.flatpak"
+   },
+   "img": null
+  },
+  {
+   "repo": "FWGS/xash3d-fwgs",
+   "n": "Xash3D FWGS",
+   "orig": "Half-Life",
+   "sys": "PC",
+   "kind": "port",
+   "data": "The valve folder from your own Half-Life.",
+   "desc": "Xash3D FWGS engine",
+   "stars": 2994,
+   "lic": null,
+   "pushed": "2026-12-08",
+   "archived": false,
+   "doc": "https://github.com/FWGS/xash3d-fwgs#readme",
+   "rel": {
+    "tag": "continuous",
+    "date": "2026-12-06",
+    "u": "https://github.com/FWGS/xash3d-fwgs/releases/tag/continuous",
+    "pre": true
+   },
+   "l": {
+    "n": "xash3d-fwgs-amd64.AppImage",
+    "u": "https://github.com/FWGS/xash3d-fwgs/releases/download/continuous/xash3d-fwgs-amd64.AppImage"
+   },
+   "a": {
+    "n": "xash3d-fwgs-android.apk",
+    "u": "https://github.com/FWGS/xash3d-fwgs/releases/download/continuous/xash3d-fwgs-android.apk"
+   },
+   "i": {
+    "n": "xash3d-fwgs-ios-arm64.ipa",
+    "u": "https://github.com/FWGS/xash3d-fwgs/releases/download/continuous/xash3d-fwgs-ios-arm64.ipa"
+   },
+   "img": null
+  },
+  {
+   "repo": "gerstrong/Commander-Genius",
+   "n": "Commander Genius",
+   "orig": "Commander Keen",
+   "sys": "PC",
+   "kind": "port",
+   "data": "Episode files from your own Keen, or the free shareware episodes.",
+   "desc": "Modern Interpreter for the Commander Keen (Vorticon Dreams and Galaxy) and also Cosmos Cosmic Adventure games. This is a mirror repo: The main gitlab repository is at: https://gitlab.com/Dringgstein/Commander-Genius",
+   "stars": 229,
+   "lic": "NOASSERTION",
+   "pushed": "2026-09-30",
+   "archived": false,
+   "doc": "https://github.com/gerstrong/Commander-Genius#readme",
+   "img": null
+  },
+  {
+   "repo": "NagyD/SDLPoP",
+   "n": "SDLPoP",
+   "orig": "Prince of Persia",
+   "sys": "PC",
+   "kind": "port",
+   "data": "",
+   "desc": "An open-source port of Prince of Persia, based on the disassembly of the DOS version.",
+   "stars": 1331,
+   "lic": "GPL-3.0",
+   "pushed": "2026-11-09",
+   "archived": false,
+   "doc": "https://github.com/NagyD/SDLPoP#readme",
+   "img": null
+  },
+  {
+   "repo": "doukutsu-rs/doukutsu-rs",
+   "n": "doukutsu-rs",
+   "orig": "Cave Story",
+   "sys": "PC",
+   "kind": "port",
+   "data": "The data folder from the freeware Cave Story (free download).",
+   "desc": "A faithful and open-source remake of Cave Story's engine written in Rust",
+   "stars": 1334,
+   "lic": "MIT",
+   "pushed": "2026-11-16",
+   "archived": false,
+   "doc": "https://github.com/doukutsu-rs/doukutsu-rs#readme",
+   "rel": {
+    "tag": "1.0.0",
+    "date": "2026-06-03",
+    "u": "https://github.com/doukutsu-rs/doukutsu-rs/releases/tag/1.0.0",
+    "pre": false
+   },
+   "l": {
+    "n": "doukutsu-rs_linux_1.0.0.x86_64.elf",
+    "u": "https://github.com/doukutsu-rs/doukutsu-rs/releases/download/1.0.0/doukutsu-rs_linux_1.0.0.x86_64.elf"
+   },
+   "a": {
+    "n": "doukutsu-rs_android_1.0.0.universal.apk",
+    "u": "https://github.com/doukutsu-rs/doukutsu-rs/releases/download/1.0.0/doukutsu-rs_android_1.0.0.universal.apk"
+   },
+   "img": null
+  },
+  {
+   "repo": "nxengine/nxengine-evo",
+   "n": "NXEngine-evo",
+   "orig": "Cave Story",
+   "sys": "PC",
+   "kind": "port",
+   "data": "The data folder from the freeware Cave Story (free download).",
+   "desc": "nxengine refactoring",
+   "stars": 556,
+   "lic": "GPL-3.0",
+   "pushed": "2026-10-23",
+   "archived": false,
+   "doc": "https://github.com/nxengine/nxengine-evo#readme",
+   "rel": {
+    "tag": "v2.6.5-1",
+    "date": "2021-07-08",
+    "u": "https://github.com/nxengine/nxengine-evo/releases/tag/v2.6.5-1",
+    "pre": false
+   },
+   "l": {
+    "n": "NXEngine-Evo-v2.6.5-1-Linux-x86_64.AppImage",
+    "u": "https://github.com/nxengine/nxengine-evo/releases/download/v2.6.5-1/NXEngine-Evo-v2.6.5-1-Linux-x86_64.AppImage"
+   },
+   "img": null
+  },
+  {
+   "repo": "LostArtefacts/TRX",
+   "n": "TRX",
+   "orig": "Tomb Raider",
+   "sys": "PC",
+   "kind": "port",
+   "data": "Data from your own Tomb Raider I or II.",
+   "desc": "Open source re-implementation of Tomb Raider I, Tomb Raider II and Tomb Raider III, along with additional enhancements and bugfixes",
+   "stars": 1053,
+   "lic": "GPL-3.0",
+   "pushed": "2026-12-05",
+   "archived": false,
+   "doc": "https://github.com/LostArtefacts/TRX/blob/develop/docs/BUILDING.md",
+   "rel": {
+    "tag": "trx-1.12",
+    "date": "2026-11-02",
+    "u": "https://github.com/LostArtefacts/TRX/releases/tag/trx-1.12",
+    "pre": false
+   },
+   "l": {
+    "n": "TRX-1.12-Linux.zip",
+    "u": "https://github.com/LostArtefacts/TRX/releases/download/trx-1.12/TRX-1.12-Linux.zip"
+   },
+   "img": null
+  },
+  {
+   "repo": "XProger/OpenLara",
+   "n": "OpenLara",
+   "orig": "Tomb Raider",
+   "sys": "PC",
+   "kind": "port",
+   "data": "Level files from your own Tomb Raider (a demo level is free).",
+   "desc": "Classic Tomb Raider open-source engine",
+   "stars": 5168,
+   "lic": "BSD-2-Clause",
+   "pushed": "2026-07-26",
+   "archived": false,
+   "doc": "https://github.com/XProger/OpenLara#readme",
+   "rel": {
+    "tag": "latest",
+    "date": "2019-01-11",
+    "u": "https://github.com/XProger/OpenLara/releases/tag/latest",
+    "pre": false
+   },
+   "a": {
+    "n": "OpenLara_android.zip",
+    "u": "https://github.com/XProger/OpenLara/releases/download/latest/OpenLara_android.zip"
+   },
+   "i": {
+    "n": "OpenLara_ios.zip",
+    "u": "https://github.com/XProger/OpenLara/releases/download/latest/OpenLara_ios.zip"
+   },
+   "img": null
+  },
+  {
+   "repo": "phoboslab/wipeout-rewrite",
+   "n": "wipEout rewrite",
+   "orig": "Wipeout",
+   "sys": "PS1",
+   "kind": "port",
+   "data": "The wipeout/ data folder from the PC or PS1 version.",
+   "desc": "",
+   "stars": 3017,
+   "lic": null,
+   "pushed": "2026-09-27",
+   "archived": false,
+   "doc": "https://github.com/phoboslab/wipeout-rewrite#readme",
+   "img": null
+  },
+  {
+   "repo": "scummvm/scummvm",
+   "n": "ScummVM",
+   "orig": "Beneath a Steel Sky",
+   "sys": "PC",
+   "kind": "port",
+   "data": "Data from adventure games you own; several (Beneath a Steel Sky, Flight of the Amazon Queen, Lure of the Temptress) are free downloads.",
+   "desc": "ScummVM main repository",
+   "stars": 2925,
+   "lic": "GPL-3.0",
+   "pushed": "2026-12-09",
+   "archived": false,
+   "doc": "https://github.com/scummvm/scummvm#readme",
+   "rel": {
+    "tag": "v2026.4.0",
+    "date": "2026-10-11",
+    "u": "https://github.com/scummvm/scummvm/releases/tag/v2026.4.0",
+    "pre": false
+   },
+   "img": null
+  },
+  {
+   "repo": "supertuxkart/stk-code",
+   "n": "SuperTuxKart",
+   "orig": "SuperTuxKart",
+   "sys": "Open",
+   "kind": "open",
+   "data": "",
+   "desc": "The code base of SuperTuxKart",
+   "stars": 5520,
+   "lic": "NOASSERTION",
+   "pushed": "2026-12-04",
+   "archived": false,
+   "doc": "https://github.com/supertuxkart/stk-code/blob/master/INSTALL.md",
+   "rel": {
+    "tag": "1.5",
+    "date": "2025-10-20",
+    "u": "https://github.com/supertuxkart/stk-code/releases/tag/1.5",
+    "pre": false
+   },
+   "l": {
+    "n": "SuperTuxKart-1.5-linux-x86_64.tar.gz",
+    "u": "https://github.com/supertuxkart/stk-code/releases/download/1.5/SuperTuxKart-1.5-linux-x86_64.tar.gz"
+   },
+   "a": {
+    "n": "SuperTuxKart-1.5.apk",
+    "u": "https://github.com/supertuxkart/stk-code/releases/download/1.5/SuperTuxKart-1.5.apk"
+   },
+   "img": null
+  },
+  {
+   "repo": "SuperTux/supertux",
+   "n": "SuperTux",
+   "orig": "SuperTux",
+   "sys": "Open",
+   "kind": "open",
+   "data": "",
+   "desc": "SuperTux source code",
+   "stars": 3242,
+   "lic": "GPL-3.0",
+   "pushed": "2026-12-07",
+   "archived": false,
+   "doc": "https://github.com/SuperTux/supertux/blob/master/INSTALL.md",
+   "rel": {
+    "tag": "v0.7.0.1",
+    "date": "2026-11-22",
+    "u": "https://github.com/SuperTux/supertux/releases/tag/v0.7.0.1",
+    "pre": false
+   },
+   "l": {
+    "n": "SuperTux-v0.7.0.1.glibc2.43-x86_64.AppImage",
+    "u": "https://github.com/SuperTux/supertux/releases/download/v0.7.0.1/SuperTux-v0.7.0.1.glibc2.43-x86_64.AppImage"
+   },
+   "a": {
+    "n": "SuperTux-0.7.0.1-arm64-v8a.apk",
+    "u": "https://github.com/SuperTux/supertux/releases/download/v0.7.0.1/SuperTux-0.7.0.1-arm64-v8a.apk"
+   },
+   "img": null
+  },
+  {
+   "repo": "Anuken/Mindustry",
+   "n": "Mindustry",
+   "orig": "Mindustry",
+   "sys": "Open",
+   "kind": "open",
+   "data": "",
+   "desc": "The automation tower defense RTS",
+   "stars": 30084,
+   "lic": "GPL-3.0",
+   "pushed": "2026-11-18",
+   "archived": false,
+   "doc": "https://github.com/Anuken/Mindustry#readme",
+   "rel": {
+    "tag": "v160.8",
+    "date": "2026-11-18",
+    "u": "https://github.com/Anuken/Mindustry/releases/tag/v160.8",
+    "pre": false
+   },
+   "img": null
+  },
+  {
+   "repo": "00-Evan/shattered-pixel-dungeon",
+   "n": "Shattered Pixel Dungeon",
+   "orig": "Shattered Pixel Dungeon",
+   "sys": "Open",
+   "kind": "open",
+   "data": "",
+   "desc": "Shattered Pixel Dungeon is an open-source traditional roguelike dungeon crawler with randomized levels and enemies, and hundreds of items to collect and use. It's based on the source code of Pixel Dungeon, by Watabou.",
+   "stars": 6936,
+   "lic": "GPL-3.0",
+   "pushed": "2026-11-25",
+   "archived": false,
+   "doc": "https://github.com/00-Evan/shattered-pixel-dungeon/blob/master/docs/compiling-for-android.md",
+   "rel": {
+    "tag": "v4.0.3",
+    "date": "2026-11-25",
+    "u": "https://github.com/00-Evan/shattered-pixel-dungeon/releases/tag/v4.0.3",
+    "pre": false
+   },
+   "l": {
+    "n": "ShatteredPD-v4.0.3-Linux.zip",
+    "u": "https://github.com/00-Evan/shattered-pixel-dungeon/releases/download/v4.0.3/ShatteredPD-v4.0.3-Linux.zip"
+   },
+   "a": {
+    "n": "ShatteredPD-v4.0.3-Android.apk",
+    "u": "https://github.com/00-Evan/shattered-pixel-dungeon/releases/download/v4.0.3/ShatteredPD-v4.0.3-Android.apk"
+   },
+   "img": null
+  },
+  {
+   "repo": "wesnoth/wesnoth",
+   "n": "Battle for Wesnoth",
+   "orig": "The Battle for Wesnoth",
+   "sys": "Open",
+   "kind": "open",
+   "data": "",
+   "desc": "An open source, turn-based strategy game with a high fantasy theme.",
+   "stars": 7029,
+   "lic": "GPL-2.0",
+   "pushed": "2026-12-08",
+   "archived": false,
+   "doc": "https://github.com/wesnoth/wesnoth/blob/master/INSTALL.md",
+   "img": null
+  },
+  {
+   "repo": "luanti-org/luanti",
+   "n": "Luanti (Minetest)",
+   "orig": "Luanti",
+   "sys": "Open",
+   "kind": "open",
+   "data": "A game to play inside it, e.g. Minetest Game or VoxeLibre from the built-in content browser.",
+   "desc": "Luanti (formerly Minetest) is an open source voxel game-creation platform with easy modding and game creation",
+   "stars": 13947,
+   "lic": "NOASSERTION",
+   "pushed": "2026-12-07",
+   "archived": false,
+   "doc": "https://github.com/luanti-org/luanti#readme",
+   "rel": {
+    "tag": "5.18.1",
+    "date": "2026-12-01",
+    "u": "https://github.com/luanti-org/luanti/releases/tag/5.18.1",
+    "pre": false
+   },
+   "a": {
+    "n": "luanti-5.18.1-arm64-v8a.apk",
+    "u": "https://github.com/luanti-org/luanti/releases/download/5.18.1/luanti-5.18.1-arm64-v8a.apk"
+   },
+   "img": null
+  },
+  {
+   "repo": "yairm210/Unciv",
+   "n": "Unciv",
+   "orig": "Sid Meier's Civilization V",
+   "sys": "Open",
+   "kind": "open",
+   "data": "",
+   "desc": "Open-source Android/Desktop remake of Civ V",
+   "stars": 11713,
+   "lic": "MPL-2.0",
+   "pushed": "2026-12-08",
+   "archived": false,
+   "doc": "https://github.com/yairm210/Unciv#readme",
+   "rel": {
+    "tag": "5.0.6",
+    "date": "2026-12-06",
+    "u": "https://github.com/yairm210/Unciv/releases/tag/5.0.6",
+    "pre": false
+   },
+   "l": {
+    "n": "Unciv-Linux64.zip",
+    "u": "https://github.com/yairm210/Unciv/releases/download/5.0.6/Unciv-Linux64.zip"
+   },
+   "a": {
+    "n": "Unciv-signed.apk",
+    "u": "https://github.com/yairm210/Unciv/releases/download/5.0.6/Unciv-signed.apk"
+   },
+   "img": "img/yairm210-unciv.jpg"
+  },
+  {
+   "repo": "CleverRaven/Cataclysm-DDA",
+   "n": "Cataclysm: Dark Days Ahead",
+   "orig": "Cataclysm: Dark Days Ahead",
+   "sys": "Open",
+   "kind": "open",
+   "data": "",
+   "desc": "Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.",
+   "stars": 13633,
+   "lic": "NOASSERTION",
+   "pushed": "2026-12-09",
+   "archived": false,
+   "doc": "https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/Blank_Building_Template.txt",
+   "rel": {
+    "tag": "cdda-experimental-2026-12-09-0542",
+    "date": "2026-12-09",
+    "u": "https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-09-0542",
+    "pre": true
+   },
+   "l": {
+    "n": "cdda-linux-terminal-only-x64-2026-12-09-0542.tar.gz",
+    "u": "https://github.com/CleverRaven/Cataclysm-DDA/releases/download/cdda-experimental-2026-12-09-0542/cdda-linux-terminal-only-x64-2026-12-09-0542.tar.gz"
+   },
+   "a": {
+    "n": "cdda-android-x32-2026-12-09-0542.apk",
+    "u": "https://github.com/CleverRaven/Cataclysm-DDA/releases/download/cdda-experimental-2026-12-09-0542/cdda-android-x32-2026-12-09-0542.apk"
+   },
+   "img": null
+  },
+  {
+   "repo": "endless-sky/endless-sky",
+   "n": "Endless Sky",
+   "orig": "Endless Sky",
+   "sys": "Open",
+   "kind": "open",
+   "data": "",
+   "desc": "Space exploration, trading, and combat game.",
+   "stars": 7787,
+   "lic": "GPL-3.0",
+   "pushed": "2026-12-07",
+   "archived": false,
+   "doc": "https://github.com/endless-sky/endless-sky#readme",
+   "rel": {
+    "tag": "v0.11.4",
+    "date": "2026-10-31",
+    "u": "https://github.com/endless-sky/endless-sky/releases/tag/v0.11.4",
+    "pre": false
+   },
+   "l": {
+    "n": "Endless_Sky-v0.11.4-x86_64.AppImage",
+    "u": "https://github.com/endless-sky/endless-sky/releases/download/v0.11.4/Endless_Sky-v0.11.4-x86_64.AppImage"
+   },
+   "img": null
+  },
+  {
+   "repo": "ddnet/ddnet",
+   "n": "DDraceNetwork",
+   "orig": "Teeworlds",
+   "sys": "Open",
+   "kind": "open",
+   "data": "",
+   "desc": "DDraceNetwork, a free cooperative platformer game",
+   "stars": 871,
+   "lic": "NOASSERTION",
+   "pushed": "2026-12-09",
+   "archived": false,
+   "doc": "https://github.com/ddnet/ddnet/blob/master/docs/BUILDING-android.md",
+   "img": null
+  },
+  {
+   "repo": "freeciv/freeciv",
+   "n": "Freeciv",
+   "orig": "Freeciv",
+   "sys": "Open",
+   "kind": "open",
+   "data": "",
+   "desc": "Freeciv is a Free and Open Source empire-building strategy game inspired by the history of human civilization. Upstream repository for the standalone Freeciv client and server. Report bugs and submit patches at https://redmine.freeciv.org/projects/freeciv",
+   "stars": 1642,
+   "lic": "GPL-2.0",
+   "pushed": "2026-12-06",
+   "archived": false,
+   "doc": "https://github.com/freeciv/freeciv/blob/main/INSTALL",
+   "img": "img/freeciv-freeciv.jpg"
+  },
+  {
+   "repo": "naev/naev",
+   "n": "Naev",
+   "orig": "Naev",
+   "sys": "Open",
+   "kind": "open",
+   "data": "",
+   "desc": "Naev has moved to codeberg! This is just a mirror.",
+   "stars": 948,
+   "lic": "NOASSERTION",
+   "pushed": "2026-12-06",
+   "archived": false,
+   "doc": "https://github.com/naev/naev#readme",
+   "rel": {
+    "tag": "v0.12.6",
+    "date": "2025-07-08",
+    "u": "https://github.com/naev/naev/releases/tag/v0.12.6",
+    "pre": false
+   },
+   "l": {
+    "n": "naev-0.12.6-linux-x86-64.AppImage",
+    "u": "https://github.com/naev/naev/releases/download/v0.12.6/naev-0.12.6-linux-x86-64.AppImage"
+   },
+   "img": null
+  },
+  {
+   "repo": "agateau/pixelwheels",
+   "n": "Pixel Wheels",
+   "orig": "Pixel Wheels",
+   "sys": "Open",
+   "kind": "open",
+   "data": "",
+   "desc": "A top-down retro racing game for PC (Linux, macOS, Windows) and Android. ",
+   "stars": 461,
+   "lic": "NOASSERTION",
+   "pushed": "2026-04-18",
+   "archived": false,
+   "doc": "https://github.com/agateau/pixelwheels/blob/master/docs/building.md",
+   "rel": {
+    "tag": "1.0.1",
+    "date": "2025-12-20",
+    "u": "https://github.com/agateau/pixelwheels/releases/tag/1.0.1",
+    "pre": false
+   },
+   "l": {
+    "n": "pixelwheels-1.0.1-linux64.zip",
+    "u": "https://github.com/agateau/pixelwheels/releases/download/1.0.1/pixelwheels-1.0.1-linux64.zip"
+   },
+   "a": {
+    "n": "pixelwheels-itchio-1.0.1.apk",
+    "u": "https://github.com/agateau/pixelwheels/releases/download/1.0.1/pixelwheels-itchio-1.0.1.apk"
+   },
+   "img": null
+  },
+  {
+   "repo": "taisei-project/taisei",
+   "n": "Taisei",
+   "orig": "Touhou Project",
+   "sys": "Open",
+   "kind": "open",
+   "data": "",
+   "desc": "A free and open-source Touhou Project fangame",
+   "stars": 1682,
+   "lic": "NOASSERTION",
+   "pushed": "2026-12-07",
+   "archived": false,
+   "doc": "https://github.com/taisei-project/taisei/blob/master/doc/BUILD.rst",
+   "rel": {
+    "tag": "v1.4.6",
+    "date": "2026-08-02",
+    "u": "https://github.com/taisei-project/taisei/releases/tag/v1.4.6",
+    "pre": false
+   },
+   "l": {
+    "n": "Taisei-1.4.6-linux-x86_64.tar.xz",
+    "u": "https://github.com/taisei-project/taisei/releases/download/v1.4.6/Taisei-1.4.6-linux-x86_64.tar.xz"
+   },
+   "img": null
+  },
+  {
+   "repo": "yvt/openspades",
+   "n": "OpenSpades",
+   "orig": "Ace of Spades",
+   "sys": "Open",
+   "kind": "open",
+   "data": "",
+   "desc": "Compatible client of Ace of Spades 0.75",
+   "stars": 1258,
+   "lic": "GPL-3.0",
+   "pushed": "2024-06-06",
+   "archived": false,
+   "doc": "https://github.com/yvt/openspades#readme",
+   "rel": {
+    "tag": "v0.1.3",
+    "date": "2019-01-04",
+    "u": "https://github.com/yvt/openspades/releases/tag/v0.1.3",
+    "pre": false
+   },
+   "img": null
+  },
+  {
+   "repo": "frogatto/frogatto",
+   "n": "Frogatto & Friends",
+   "orig": "Frogatto & Friends",
+   "sys": "Open",
+   "kind": "open",
+   "data": "",
+   "desc": "Frogatto & Friends is an action-adventure game, starring a certain quixotic frog. ",
+   "stars": 714,
+   "lic": "NOASSERTION",
+   "pushed": "2026-10-29",
+   "archived": false,
+   "doc": "https://github.com/frogatto/frogatto/blob/master/INSTALL",
+   "rel": {
+    "tag": "4.0.0",
+    "date": "2023-04-17",
+    "u": "https://github.com/frogatto/frogatto/releases/tag/4.0.0",
+    "pre": false
+   },
+   "img": "img/frogatto-frogatto.jpg"
+  },
+  {
+   "repo": "STJr/SRB2",
+   "n": "Sonic Robo Blast 2",
+   "orig": "Sonic Robo Blast 2",
+   "sys": "Open",
+   "kind": "open",
+   "data": "",
+   "desc": "SRB2 2.2 Public (GitLab Mirror)",
+   "stars": 578,
+   "lic": "GPL-2.0",
+   "pushed": "2026-12-06",
+   "archived": false,
+   "doc": "https://github.com/STJr/SRB2#readme",
+   "rel": {
+    "tag": "SRB2_release_2.2.15",
+    "date": "2025-01-26",
+    "u": "https://github.com/STJr/SRB2/releases/tag/SRB2_release_2.2.15",
+    "pre": false
+   },
+   "img": null
+  },
+  {
+   "repo": "pret/pokered",
+   "n": "pokered",
+   "orig": "Pokémon Red and Blue",
+   "sys": "Game Boy",
+   "kind": "rom",
+   "data": "Nothing: `make` builds pokered.gbc from the source.",
+   "desc": "Disassembly of Pokémon Red/Blue",
+   "stars": 5055,
+   "lic": null,
+   "pushed": "2026-11-24",
+   "archived": false,
+   "doc": "https://github.com/pret/pokered/blob/master/INSTALL.md",
+   "img": null
+  },
+  {
+   "repo": "pret/pokecrystal",
+   "n": "pokecrystal",
+   "orig": "Pokémon Crystal",
+   "sys": "Game Boy Color",
+   "kind": "rom",
+   "data": "Nothing: `make` builds pokecrystal.gbc from the source.",
+   "desc": "Disassembly of Pokémon Crystal",
+   "stars": 2570,
+   "lic": null,
+   "pushed": "2026-11-26",
+   "archived": false,
+   "doc": "https://github.com/pret/pokecrystal/blob/master/INSTALL.md",
+   "img": null
+  },
+  {
+   "repo": "pret/pokeemerald",
+   "n": "pokeemerald",
+   "orig": "Pokémon Emerald",
+   "sys": "GBA",
+   "kind": "rom",
+   "data": "Nothing: `make` builds pokeemerald.gba (needs the agbcc compiler, see INSTALL.md).",
+   "desc": "Decompilation of Pokémon Emerald",
+   "stars": 3746,
+   "lic": null,
+   "pushed": "2026-12-07",
+   "archived": false,
+   "doc": "https://github.com/pret/pokeemerald/blob/master/INSTALL.md",
+   "img": null
+  },
+  {
+   "repo": "pret/pokefirered",
+   "n": "pokefirered",
+   "orig": "Pokémon FireRed and LeafGreen",
+   "sys": "GBA",
+   "kind": "rom",
+   "data": "Nothing: `make` builds pokefirered.gba (needs agbcc).",
+   "desc": "Decompilation of Pokémon FireRed/LeafGreen",
+   "stars": 1744,
+   "lic": null,
+   "pushed": "2026-10-20",
+   "archived": false,
+   "doc": "https://github.com/pret/pokefirered/blob/master/INSTALL.md",
+   "img": null
+  },
+  {
+   "repo": "SimonLarsen/tobutobugirl",
+   "n": "Tobu Tobu Girl",
+   "orig": "Tobu Tobu Girl",
+   "sys": "Game Boy",
+   "kind": "rom",
+   "data": "",
+   "desc": "An arcade platformer homebrew game for the Game Boy",
+   "stars": 308,
+   "lic": "MIT",
+   "pushed": "2019-01-26",
+   "archived": false,
+   "doc": "https://github.com/SimonLarsen/tobutobugirl#readme",
+   "img": null
+  },
+  {
+   "repo": "AntonioND/ucity",
+   "n": "µCity",
+   "orig": "µCity",
+   "sys": "Game Boy Color",
+   "kind": "rom",
+   "data": "",
+   "desc": "The open-source city building game for Game Boy Color.",
+   "stars": 493,
+   "lic": null,
+   "pushed": "2026-01-25",
+   "archived": false,
+   "doc": "https://github.com/AntonioND/ucity/blob/master/docs/simulation-buildings.rst",
+   "rel": {
+    "tag": "v1.3",
+    "date": "2025-08-08",
+    "u": "https://github.com/AntonioND/ucity/releases/tag/v1.3",
+    "pre": false
+   },
+   "r": {
+    "n": "ucity.gbc",
+    "u": "https://github.com/AntonioND/ucity/releases/download/v1.3/ucity.gbc"
+   },
+   "img": null
+  },
+  {
+   "repo": "pinobatch/libbet",
+   "n": "Libbet and the Magic Floor",
+   "orig": "Libbet and the Magic Floor",
+   "sys": "Game Boy",
+   "kind": "rom",
+   "data": "",
+   "desc": "Libbet and the Magic Floor - a puzzle game for Game Boy",
+   "stars": 41,
+   "lic": "Zlib",
+   "pushed": "2026-07-31",
+   "archived": false,
+   "doc": "https://github.com/pinobatch/libbet#readme",
+   "rel": {
+    "tag": "v0.08",
+    "date": "2024-01-02",
+    "u": "https://github.com/pinobatch/libbet/releases/tag/v0.08",
+    "pre": false
+   },
+   "r": {
+    "n": "libbet.gb",
+    "u": "https://github.com/pinobatch/libbet/releases/download/v0.08/libbet.gb"
+   },
+   "img": null
+  },
+  {
+   "repo": "pinobatch/thwaite-nes",
+   "n": "Thwaite",
+   "orig": "Thwaite",
+   "sys": "NES",
+   "kind": "rom",
+   "data": "",
+   "desc": "Small town anti-ballistic missile game for NES",
+   "stars": 30,
+   "lic": "GPL-3.0",
+   "pushed": "2024-05-19",
+   "archived": false,
+   "doc": "https://github.com/pinobatch/thwaite-nes#readme",
+   "rel": {
+    "tag": "v0.04",
+    "date": "2018-10-19",
+    "u": "https://github.com/pinobatch/thwaite-nes/releases/tag/v0.04",
+    "pre": false
+   },
+   "r": {
+    "n": "thwaite.nes",
+    "u": "https://github.com/pinobatch/thwaite-nes/releases/download/v0.04/thwaite.nes"
+   },
+   "img": null
+  },
+  {
+   "repo": "NovaSquirrel/NovaTheSquirrel",
+   "n": "Nova the Squirrel",
+   "orig": "Nova the Squirrel",
+   "sys": "NES",
+   "kind": "rom",
+   "data": "",
+   "desc": "an open source NES platformer game",
+   "stars": 241,
+   "lic": "GPL-3.0",
+   "pushed": "2026-11-01",
+   "archived": false,
+   "doc": "https://github.com/NovaSquirrel/NovaTheSquirrel#readme",
+   "rel": {
+    "tag": "v1.0.6a",
+    "date": "2019-04-30",
+    "u": "https://github.com/NovaSquirrel/NovaTheSquirrel/releases/tag/v1.0.6a",
+    "pre": false
+   },
+   "r": {
+    "n": "nova.nes",
+    "u": "https://github.com/NovaSquirrel/NovaTheSquirrel/releases/download/v1.0.6a/nova.nes"
+   },
+   "img": null
+  },
+  {
+   "repo": "sgadrat/super-tilt-bro",
+   "n": "Super Tilt Bro.",
+   "orig": "Super Tilt Bro.",
+   "sys": "NES",
+   "kind": "rom",
+   "data": "",
+   "desc": "NES homebrew inspired by Super Smash Bros",
+   "stars": 160,
+   "lic": "WTFPL",
+   "pushed": "2026-02-01",
+   "archived": false,
+   "doc": "https://github.com/sgadrat/super-tilt-bro#readme",
+   "img": null
+  }
+ ],
+ "emu": [
+  {
+   "repo": "mgba-emu/mgba",
+   "n": "mGBA",
+   "what": "Game Boy, Game Boy Color, GBA",
+   "stars": 7668
+  },
+  {
+   "repo": "SourMesen/Mesen2",
+   "n": "Mesen 2",
+   "what": "NES, SNES, Game Boy, GBA, PC Engine",
+   "stars": 2407
+  },
+  {
+   "repo": "libretro/RetroArch",
+   "n": "RetroArch",
+   "what": "Nearly every system, via cores",
+   "stars": 14811
+  },
+  {
+   "repo": "Swordfish90/Lemuroid",
+   "n": "Lemuroid",
+   "what": "Android front-end for NES, SNES, GB, GBA, N64 and more",
+   "stars": 4601
+  },
+  {
+   "repo": "rileytestut/Delta",
+   "n": "Delta",
+   "what": "iPad / iPhone: NES, SNES, GB, GBA, N64, DS",
+   "stars": 6297
+  },
+  {
+   "repo": "altstoreio/AltStore",
+   "n": "AltStore",
+   "what": "iPad sideloading tool for .ipa files",
+   "stars": 15191
+  },
+  {
+   "repo": "SideStore/SideStore",
+   "n": "SideStore",
+   "what": "iPad sideloading without a computer after setup",
+   "stars": 7976
+  }
+ ]
+}
