@@ -1,7 +1,8 @@
 """Hand-curated catalogue. Facts about releases/platforms come from GitHub (collect.py); this file only says
 what each project is and what game files you must bring.
 kind: decomp = rebuilt from a decompiled original, port = source port / engine remake,
-      open = open-source game with free data, rom = source that builds a ROM file to play in an emulator.
+      open = open-source game with free data, rom = source that builds a ROM file to play in an emulator,
+      emu = a commercial game you own, run through an open-source emulator / compat layer (repo = that emulator).
 data: what you must supply ('' = nothing, everything is free in the download)."""
 
 G = [
@@ -89,6 +90,22 @@ G = [
  ('pinobatch/thwaite-nes', 'Thwaite', 'Thwaite', 'NES', 'rom', ''),
  ('NovaSquirrel/NovaTheSquirrel', 'Nova the Squirrel', 'Nova the Squirrel', 'NES', 'rom', ''),
  ('sgadrat/super-tilt-bro', 'Super Tilt Bro.', 'Super Tilt Bro.', 'NES', 'rom', ''),
+ # From @rae.x_games TikTok "15 OFFLINE Game Port Android" part 13: commercial games run on Android through an open-source emulator or compat layer.
+ ('brunodev85/winlator', 'Winlator', 'Need for Speed: Most Wanted (2005 video game)', 'PC', 'emu', "Install your own PC copy inside Winlator: copy the game folder or installer to the phone, open it from Winlator's D: drive and create a shortcut to the .exe. Pick a Turnip/VirGL driver and DXVK per the Winlator README."),
+ ('ARMSX2/ARMSX2', 'ARMSX2', 'Mortal Kombat: Shaolin Monks', 'PS2', 'emu', 'An ISO dumped from your own PS2 disc, plus a PS2 BIOS dumped from your own console (ARMSX2 asks for both on first launch).'),
+ ('brunodev85/winlator', 'Winlator', 'Naruto Shippuden: Ultimate Ninja Storm Generations', 'PC', 'emu', "Install your own PC copy inside Winlator: copy the game folder or installer to the phone, open it from Winlator's D: drive and create a shortcut to the .exe. Pick a Turnip/VirGL driver and DXVK per the Winlator README."),
+ ('brunodev85/winlator', 'Winlator', 'Prototype (video game)', 'PC', 'emu', "Install your own PC copy inside Winlator: copy the game folder or installer to the phone, open it from Winlator's D: drive and create a shortcut to the .exe. Pick a Turnip/VirGL driver and DXVK per the Winlator README."),
+ ('brunodev85/winlator', 'Winlator', 'Hades (video game)', 'PC', 'emu', "Install your own PC copy inside Winlator: copy the game folder or installer to the phone, open it from Winlator's D: drive and create a shortcut to the .exe. Pick a Turnip/VirGL driver and DXVK per the Winlator README."),
+ ('brunodev85/winlator', 'Winlator', 'Resident Evil 4', 'PC', 'emu', "Install your own PC copy inside Winlator: copy the game folder or installer to the phone, open it from Winlator's D: drive and create a shortcut to the .exe. Pick a Turnip/VirGL driver and DXVK per the Winlator README."),
+ ('ARMSX2/ARMSX2', 'ARMSX2', 'Black (video game)', 'PS2', 'emu', 'An ISO dumped from your own PS2 disc, plus a PS2 BIOS dumped from your own console (ARMSX2 asks for both on first launch).'),
+ ('brunodev85/winlator', 'Winlator', 'Left 4 Dead 2', 'PC', 'emu', "Install your own PC copy inside Winlator: copy the game folder or installer to the phone, open it from Winlator's D: drive and create a shortcut to the .exe. Pick a Turnip/VirGL driver and DXVK per the Winlator README."),
+ ('brunodev85/winlator', 'Winlator', 'Naruto Shippuden: Ultimate Ninja Storm 3', 'PC', 'emu', "Install your own PC copy inside Winlator: copy the game folder or installer to the phone, open it from Winlator's D: drive and create a shortcut to the .exe. Pick a Turnip/VirGL driver and DXVK per the Winlator README."),
+ ('brunodev85/winlator', 'Winlator', 'Need for Speed: Most Wanted (2012 video game)', 'PC', 'emu', "Install your own PC copy inside Winlator: copy the game folder or installer to the phone, open it from Winlator's D: drive and create a shortcut to the .exe. Pick a Turnip/VirGL driver and DXVK per the Winlator README."),
+ ('brunodev85/winlator', 'Winlator', 'Doom (2016 video game)', 'PC', 'emu', "Install your own PC copy inside Winlator: copy the game folder or installer to the phone, open it from Winlator's D: drive and create a shortcut to the .exe. Pick a Turnip/VirGL driver and DXVK per the Winlator README. Needs a Vulkan-capable GPU (Adreno 6xx+); about 21 GB."),
+ ('brunodev85/winlator', 'Winlator', 'Halo 2', 'PC', 'emu', "Install your own PC copy inside Winlator: copy the game folder or installer to the phone, open it from Winlator's D: drive and create a shortcut to the .exe. Pick a Turnip/VirGL driver and DXVK per the Winlator README. Use the Windows Vista PC version; LAN play works between devices on the same Wi-Fi."),
+ ('brunodev85/winlator', 'Winlator', 'Just Cause 2', 'PC', 'emu', "Install your own PC copy inside Winlator: copy the game folder or installer to the phone, open it from Winlator's D: drive and create a shortcut to the .exe. Pick a Turnip/VirGL driver and DXVK per the Winlator README."),
+ ('brunodev85/winlator', 'Winlator', 'Minecraft Dungeons', 'PC', 'emu', "Install your own PC copy inside Winlator: copy the game folder or installer to the phone, open it from Winlator's D: drive and create a shortcut to the .exe. Pick a Turnip/VirGL driver and DXVK per the Winlator README."),
+ ('hrydgard/ppsspp', 'PPSSPP', 'Monster Hunter Portable 3rd', 'PSP', 'emu', 'An ISO dumped from your own Monster Hunter Portable 3rd UMD. Japanese only; an English fan patch exists.'),
 ]
 
 # Emulators to run ROM files, all open source with downloads outside app stores.
@@ -99,6 +116,9 @@ EMU = [
  ('Swordfish90/Lemuroid', 'Lemuroid', 'Android front-end for NES, SNES, GB, GBA, N64 and more'),
  ('rileytestut/Delta', 'Delta', 'iPad / iPhone: NES, SNES, GB, GBA, N64, DS'),
  ('altstoreio/AltStore', 'AltStore', 'iPad sideloading tool for .ipa files'),
+ ('brunodev85/winlator', 'Winlator', 'Android: Windows PC games via Wine + Box64'),
+ ('ARMSX2/ARMSX2', 'ARMSX2', 'Android / iPad: PlayStation 2'),
+ ('hrydgard/ppsspp', 'PPSSPP', 'Android, Linux, iPad: PSP'),
  ('SideStore/SideStore', 'SideStore', 'iPad sideloading without a computer after setup'),
 ]
 

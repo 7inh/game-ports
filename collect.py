@@ -8,7 +8,7 @@ IMG = D / 'site' / 'img'; IMG.mkdir(parents=True, exist_ok=True)
 CACHE = D / 'data' / 'gh-cache.json'
 cache = json.loads(CACHE.read_text()) if CACHE.exists() else {}
 UA = {'User-Agent': 'game-ports-ledger/1.0 (static catalogue builder)'}
-TYPE = {'decomp': 'Decompilation port', 'port': 'Source port', 'open': 'Open-source game', 'rom': 'ROM build'}
+TYPE = {'decomp': 'Decompilation port', 'port': 'Source port', 'open': 'Open-source game', 'rom': 'ROM build', 'emu': 'Emulator / compat layer'}
 PLATMAP = {'iOS': 'iPad', 'iPadOS': 'iPad'}
 
 def gh(path):
@@ -79,9 +79,11 @@ for g in pp['games']:
 have = {p['repo'].lower() for g in games.values() for p in g['projects']}
 for repo, title, wiki, sysm, kind, data in G:
     if repo.lower() in have: continue
-    gid = GAME_OF.get(repo) or re.sub(r'[^a-z0-9]+', '-', wiki.split(' (')[0].lower()).strip('-')
+    name = re.sub(r' \((\d{4}) video game\)$', r' (\1)', wiki) if kind == 'emu' else wiki.split(' (')[0]  # keep year: NFS MW 2005 vs 2012, Doom 2016
+    name = name.split(' (')[0] if not re.search(r'\(\d{4}\)$', name) else name
+    gid = GAME_OF.get(repo) or re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')
     if gid not in games:
-        games[gid] = {'id': gid, 'n': wiki.split(' (')[0], 'wiki': wiki, 'src': 'ledger', 'orig': [sysm] if sysm != 'Open' else [], 'projects': []}
+        games[gid] = {'id': gid, 'n': name, 'wiki': wiki, 'src': 'ledger', 'orig': [sysm] if sysm != 'Open' else [], 'projects': []}
     games[gid]['projects'].append({'repo': repo, 'title': title, 'type': TYPE[kind], 'from': sysm, 'platforms': [], 'evidence': {},
                                    'data': data, 'src': 'ledger', 'kind': kind})
 # 3. GitHub facts
@@ -92,6 +94,9 @@ for g in games.values():
     g['projects'] = [p for p in g['projects'] if not p.get('gone')]
     for p in g['projects']:
         if p.get('kind') == 'rom': p['platforms'] = ['ROM']
+        elif p.get('kind') == 'emu':  # the emulator's own builds; Winlator is Android-only, ARM64 Linux builds don't count
+            p['platforms'] = [k for k in ('Android', 'iPad') if k in p['platforms']] or ['Android']
+            if p['repo'] == 'hrydgard/ppsspp': p['platforms'] = ['Android', 'Linux', 'iPad']; p['evidence']['Android'] = 'https://www.ppsspp.org/download/'
         elif p['src'] == 'ledger' and 'Linux' not in p['platforms'] and not p.get('gone'):
             p['platforms'].insert(0, 'Linux'); p['evidence']['Linux'] = p['doc']  # all my additions build on Linux from source
     g['projects'].sort(key=lambda p: -p.get('stars', 0))
