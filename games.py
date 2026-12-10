@@ -5,6 +5,9 @@ kind: decomp = rebuilt from a decompiled original, port = source port / engine r
       emu = a commercial game you own, run through an open-source emulator / compat layer (repo = that emulator).
 data: what you must supply ('' = nothing, everything is free in the download)."""
 
+WINLATOR = ("Install your own PC copy inside Winlator: copy the game folder or installer to the phone, open it from Winlator's D: drive "
+            "and create a shortcut to the .exe. Pick a Turnip/VirGL driver and DXVK per the Winlator README.")
+
 G = [
  # repo, title, original game (wiki page for the image), original system, kind, data you need
  ('HarbourMasters/Shipwright', 'Ship of Harkinian', 'The Legend of Zelda: Ocarina of Time', 'N64', 'decomp', 'Your own Ocarina of Time N64 ROM (.z64); the app converts it to an .o2r data file on first launch.'),
@@ -106,6 +109,17 @@ G = [
  ('brunodev85/winlator', 'Winlator', 'Just Cause 2', 'PC', 'emu', "Install your own PC copy inside Winlator: copy the game folder or installer to the phone, open it from Winlator's D: drive and create a shortcut to the .exe. Pick a Turnip/VirGL driver and DXVK per the Winlator README."),
  ('brunodev85/winlator', 'Winlator', 'Minecraft Dungeons', 'PC', 'emu', "Install your own PC copy inside Winlator: copy the game folder or installer to the phone, open it from Winlator's D: drive and create a shortcut to the .exe. Pick a Turnip/VirGL driver and DXVK per the Winlator README."),
  ('hrydgard/ppsspp', 'PPSSPP', 'Monster Hunter Portable 3rd', 'PSP', 'emu', 'An ISO dumped from your own Monster Hunter Portable 3rd UMD. Japanese only; an English fan patch exists.'),
+ # From @xbyaanx TikTok "10 Game Port In Mobile" part 4.
+ ('brunodev85/winlator', 'Winlator', 'Street Fighter X Tekken', 'PC', 'emu', WINLATOR),
+ ('brunodev85/winlator', 'Winlator', 'Mortal Kombat 11', 'PC', 'emu', WINLATOR + ' About 25 GB or more; needs a high-end phone.'),
+ ('brunodev85/winlator', 'Winlator', 'Cyberpunk 2077', 'PC', 'emu', WINLATOR + ' About 80 GB or more; needs a high-end phone, and expect low settings.'),
+ ('brunodev85/winlator', 'Winlator', 'Battlefield 2', 'PC', 'emu', WINLATOR),
+ ('brunodev85/winlator', 'Winlator', 'Call of Duty: Black Ops III', 'PC', 'emu', WINLATOR + ' About 60 GB or more; needs a high-end phone.'),
+ ('brunodev85/winlator', 'Winlator', 'Call of Duty: Ghosts', 'PC', 'emu', WINLATOR + ' About 30 GB or more.'),
+ ('brunodev85/winlator', 'Winlator', 'Portal (video game)', 'PC', 'emu', WINLATOR + ' Portal 2 is a separate PC game and installs the same way (the Switch sells both as Portal: Companion Collection).'),
+ ('brunodev85/winlator', 'Winlator', 'Singularity (video game)', 'PC', 'emu', WINLATOR),
+ ('brunodev85/winlator', 'Winlator', 'Batman: Arkham City', 'PC', 'emu', WINLATOR + ' About 16 GB or more.'),
+ ('aenu1/aps3e', 'aPS3e', "Asura's Wrath", 'PS3', 'emu', "A dump of your own Asura's Wrath PS3 disc, plus the PS3 system software file (PS3UPDAT.PUP) from Sony's site, installed in aPS3e first. The emulator is experimental: expect slowdowns and glitches. There is no PC version."),
 ]
 
 # Emulators to run ROM files, all open source with downloads outside app stores.
@@ -119,6 +133,7 @@ EMU = [
  ('brunodev85/winlator', 'Winlator', 'Android: Windows PC games via Wine + Box64'),
  ('ARMSX2/ARMSX2', 'ARMSX2', 'Android / iPad: PlayStation 2'),
  ('hrydgard/ppsspp', 'PPSSPP', 'Android, Linux, iPad: PSP'),
+ ('aenu1/aps3e', 'aPS3e', 'Android: PlayStation 3 (experimental)'),
  ('SideStore/SideStore', 'SideStore', 'iPad sideloading without a computer after setup'),
 ]
 

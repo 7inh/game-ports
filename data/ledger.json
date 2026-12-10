@@ -212,7 +212,7 @@
      "kind": "port",
      "url": "https://github.com/arx/ArxLibertatis",
      "desc": "Cross-platform port of Arx Fatalis, a first-person role-playing game",
-     "stars": 1126,
+     "stars": 1128,
      "lic": "GPL-3.0",
      "pushed": "2024-08-22",
      "archived": false,
@@ -234,6 +234,54 @@
    ],
    "img": "img/arx-fatalis.jpg",
    "imgsrc": "https://en.wikipedia.org/wiki/Arx_Fatalis"
+  },
+  {
+   "id": "asura-s-wrath",
+   "n": "Asura's Wrath",
+   "wiki": "Asura's Wrath",
+   "src": "ledger",
+   "orig": [
+    "PS3"
+   ],
+   "projects": [
+    {
+     "repo": "aenu1/aps3e",
+     "title": "aPS3e",
+     "type": "Emulator / compat layer",
+     "from": "PS3",
+     "platforms": [
+      "Android"
+     ],
+     "evidence": {
+      "Android": "https://github.com/aenu1/aps3e/releases/tag/2.44"
+     },
+     "data": "A dump of your own Asura's Wrath PS3 disc, plus the PS3 system software file (PS3UPDAT.PUP) from Sony's site, installed in aPS3e first. The emulator is experimental: expect slowdowns and glitches. There is no PC version.",
+     "src": "ledger",
+     "kind": "emu",
+     "url": "https://github.com/aenu1/aps3e",
+     "desc": "An experimental Android PS3 emulator, ported and optimized based on RPCS3. ",
+     "stars": 782,
+     "lic": null,
+     "pushed": "2026-12-08",
+     "archived": false,
+     "doc": "https://github.com/aenu1/aps3e#readme",
+     "rel": {
+      "tag": "2.44",
+      "date": "2026-12-08",
+      "u": "https://github.com/aenu1/aps3e/releases/tag/2.44",
+      "pre": false
+     },
+     "dl": {
+      "Android": {
+       "n": "2.44.apk",
+       "u": "https://github.com/aenu1/aps3e/releases/download/2.44/2.44.apk",
+       "mb": 40.1
+      }
+     }
+    }
+   ],
+   "img": "img/asura-s-wrath.jpg",
+   "imgsrc": "https://en.wikipedia.org/wiki/Asura's_Wrath"
   },
   {
    "id": "gemrb",
@@ -267,9 +315,9 @@
      "src": "PocketPorts",
      "url": "https://github.com/gemrb/gemrb",
      "desc": "GemRB is a portable open-source implementation of Bioware’s Infinity Engine.",
-     "stars": 1279,
+     "stars": 1280,
      "lic": "GPL-2.0",
-     "pushed": "2026-12-07",
+     "pushed": "2026-12-09",
      "archived": false,
      "doc": "https://github.com/gemrb/gemrb#readme",
      "rel": {
@@ -329,6 +377,102 @@
    "imgsrc": "https://en.wikipedia.org/wiki/Banjo-Kazooie_(video_game)"
   },
   {
+   "id": "batman-arkham-city",
+   "n": "Batman: Arkham City",
+   "wiki": "Batman: Arkham City",
+   "src": "ledger",
+   "orig": [
+    "PC"
+   ],
+   "projects": [
+    {
+     "repo": "brunodev85/winlator",
+     "title": "Winlator",
+     "type": "Emulator / compat layer",
+     "from": "PC",
+     "platforms": [
+      "Android"
+     ],
+     "evidence": {
+      "Android": "https://github.com/brunodev85/winlator/releases/tag/v11.2.0"
+     },
+     "data": "Install your own PC copy inside Winlator: copy the game folder or installer to the phone, open it from Winlator's D: drive and create a shortcut to the .exe. Pick a Turnip/VirGL driver and DXVK per the Winlator README. About 16 GB or more.",
+     "src": "ledger",
+     "kind": "emu",
+     "url": "https://github.com/brunodev85/winlator",
+     "desc": "Android application for running Windows applications with Wine and Box86/Box64",
+     "stars": 20448,
+     "lic": "LGPL-2.1",
+     "pushed": "2026-11-02",
+     "archived": false,
+     "doc": "https://github.com/brunodev85/winlator#readme",
+     "rel": {
+      "tag": "v11.2.0",
+      "date": "2026-08-19",
+      "u": "https://github.com/brunodev85/winlator/releases/tag/v11.2.0",
+      "pre": false
+     },
+     "dl": {
+      "Android": {
+       "n": "Winlator_11.2.apk",
+       "u": "https://github.com/brunodev85/winlator/releases/download/v11.2.0/Winlator_11.2.apk",
+       "mb": 157.5
+      }
+     }
+    }
+   ],
+   "img": "img/batman-arkham-city.jpg",
+   "imgsrc": "https://en.wikipedia.org/wiki/Batman%3A_Arkham_City"
+  },
+  {
+   "id": "battlefield-2",
+   "n": "Battlefield 2",
+   "wiki": "Battlefield 2",
+   "src": "ledger",
+   "orig": [
+    "PC"
+   ],
+   "projects": [
+    {
+     "repo": "brunodev85/winlator",
+     "title": "Winlator",
+     "type": "Emulator / compat layer",
+     "from": "PC",
+     "platforms": [
+      "Android"
+     ],
+     "evidence": {
+      "Android": "https://github.com/brunodev85/winlator/releases/tag/v11.2.0"
+     },
+     "data": "Install your own PC copy inside Winlator: copy the game folder or installer to the phone, open it from Winlator's D: drive and create a shortcut to the .exe. Pick a Turnip/VirGL driver and DXVK per the Winlator README.",
+     "src": "ledger",
+     "kind": "emu",
+     "url": "https://github.com/brunodev85/winlator",
+     "desc": "Android application for running Windows applications with Wine and Box86/Box64",
+     "stars": 20448,
+     "lic": "LGPL-2.1",
+     "pushed": "2026-11-02",
+     "archived": false,
+     "doc": "https://github.com/brunodev85/winlator#readme",
+     "rel": {
+      "tag": "v11.2.0",
+      "date": "2026-08-19",
+      "u": "https://github.com/brunodev85/winlator/releases/tag/v11.2.0",
+      "pre": false
+     },
+     "dl": {
+      "Android": {
+       "n": "Winlator_11.2.apk",
+       "u": "https://github.com/brunodev85/winlator/releases/download/v11.2.0/Winlator_11.2.apk",
+       "mb": 157.5
+      }
+     }
+    }
+   ],
+   "img": "img/battlefield-2.jpg",
+   "imgsrc": "https://en.wikipedia.org/wiki/Battlefield_2"
+  },
+  {
    "id": "black",
    "n": "Black",
    "wiki": "Black (video game)",
@@ -354,9 +498,9 @@
      "kind": "emu",
      "url": "https://github.com/ARMSX2/ARMSX2",
      "desc": "ARMSX2 - The Playstation 2 Emulator for ARM64 Platforms",
-     "stars": 2716,
+     "stars": 2726,
      "lic": "GPL-3.0",
-     "pushed": "2026-12-09",
+     "pushed": "2026-12-10",
      "archived": false,
      "doc": "https://github.com/ARMSX2/ARMSX2#readme",
      "rel": {
@@ -456,9 +600,9 @@
      "src": "PocketPorts",
      "url": "https://github.com/Keriew/augustus",
      "desc": "An open source re-implementation of Caesar III",
-     "stars": 2168,
+     "stars": 2169,
      "lic": "AGPL-3.0",
-     "pushed": "2026-12-02",
+     "pushed": "2026-12-09",
      "archived": false,
      "doc": "https://github.com/Keriew/augustus/blob/master/doc/BUILDING.md",
      "rel": {
@@ -483,6 +627,102 @@
    ],
    "img": "img/julius.jpg",
    "imgsrc": "https://en.wikipedia.org/wiki/Caesar_III"
+  },
+  {
+   "id": "call-of-duty-black-ops-iii",
+   "n": "Call of Duty: Black Ops III",
+   "wiki": "Call of Duty: Black Ops III",
+   "src": "ledger",
+   "orig": [
+    "PC"
+   ],
+   "projects": [
+    {
+     "repo": "brunodev85/winlator",
+     "title": "Winlator",
+     "type": "Emulator / compat layer",
+     "from": "PC",
+     "platforms": [
+      "Android"
+     ],
+     "evidence": {
+      "Android": "https://github.com/brunodev85/winlator/releases/tag/v11.2.0"
+     },
+     "data": "Install your own PC copy inside Winlator: copy the game folder or installer to the phone, open it from Winlator's D: drive and create a shortcut to the .exe. Pick a Turnip/VirGL driver and DXVK per the Winlator README. About 60 GB or more; needs a high-end phone.",
+     "src": "ledger",
+     "kind": "emu",
+     "url": "https://github.com/brunodev85/winlator",
+     "desc": "Android application for running Windows applications with Wine and Box86/Box64",
+     "stars": 20448,
+     "lic": "LGPL-2.1",
+     "pushed": "2026-11-02",
+     "archived": false,
+     "doc": "https://github.com/brunodev85/winlator#readme",
+     "rel": {
+      "tag": "v11.2.0",
+      "date": "2026-08-19",
+      "u": "https://github.com/brunodev85/winlator/releases/tag/v11.2.0",
+      "pre": false
+     },
+     "dl": {
+      "Android": {
+       "n": "Winlator_11.2.apk",
+       "u": "https://github.com/brunodev85/winlator/releases/download/v11.2.0/Winlator_11.2.apk",
+       "mb": 157.5
+      }
+     }
+    }
+   ],
+   "img": "img/call-of-duty-black-ops-iii.jpg",
+   "imgsrc": "https://en.wikipedia.org/wiki/Call_of_Duty%3A_Black_Ops_III"
+  },
+  {
+   "id": "call-of-duty-ghosts",
+   "n": "Call of Duty: Ghosts",
+   "wiki": "Call of Duty: Ghosts",
+   "src": "ledger",
+   "orig": [
+    "PC"
+   ],
+   "projects": [
+    {
+     "repo": "brunodev85/winlator",
+     "title": "Winlator",
+     "type": "Emulator / compat layer",
+     "from": "PC",
+     "platforms": [
+      "Android"
+     ],
+     "evidence": {
+      "Android": "https://github.com/brunodev85/winlator/releases/tag/v11.2.0"
+     },
+     "data": "Install your own PC copy inside Winlator: copy the game folder or installer to the phone, open it from Winlator's D: drive and create a shortcut to the .exe. Pick a Turnip/VirGL driver and DXVK per the Winlator README. About 30 GB or more.",
+     "src": "ledger",
+     "kind": "emu",
+     "url": "https://github.com/brunodev85/winlator",
+     "desc": "Android application for running Windows applications with Wine and Box86/Box64",
+     "stars": 20448,
+     "lic": "LGPL-2.1",
+     "pushed": "2026-11-02",
+     "archived": false,
+     "doc": "https://github.com/brunodev85/winlator#readme",
+     "rel": {
+      "tag": "v11.2.0",
+      "date": "2026-08-19",
+      "u": "https://github.com/brunodev85/winlator/releases/tag/v11.2.0",
+      "pre": false
+     },
+     "dl": {
+      "Android": {
+       "n": "Winlator_11.2.apk",
+       "u": "https://github.com/brunodev85/winlator/releases/download/v11.2.0/Winlator_11.2.apk",
+       "mb": 157.5
+      }
+     }
+    }
+   ],
+   "img": "img/call-of-duty-ghosts.jpg",
+   "imgsrc": "https://en.wikipedia.org/wiki/Call_of_Duty%3A_Ghosts"
   },
   {
    "id": "openfodder",
@@ -557,27 +797,27 @@
      "src": "PocketPorts",
      "url": "https://github.com/cataclysmbn/Cataclysm-BN",
      "desc": "Cataclysm: Bright Nights: A fork/variant of Cataclysm:DDA by CleverRaven with a mod registry at https://mods.cataclysmbn.org/",
-     "stars": 1330,
+     "stars": 1331,
      "lic": "NOASSERTION",
-     "pushed": "2026-12-09",
+     "pushed": "2026-12-10",
      "archived": false,
      "doc": "https://github.com/cataclysmbn/Cataclysm-BN#readme",
      "rel": {
-      "tag": "2026-12-08",
-      "date": "2026-12-08",
-      "u": "https://github.com/cataclysmbn/Cataclysm-BN/releases/tag/2026-12-08",
+      "tag": "2026-12-09",
+      "date": "2026-12-09",
+      "u": "https://github.com/cataclysmbn/Cataclysm-BN/releases/tag/2026-12-09",
       "pre": true
      },
      "dl": {
       "Linux": {
-       "n": "cbn-linux-curses-x64-2026-12-08.tar.gz",
-       "u": "https://github.com/cataclysmbn/Cataclysm-BN/releases/download/2026-12-08/cbn-linux-curses-x64-2026-12-08.tar.gz",
-       "mb": 141.1
+       "n": "cbn-linux-curses-x64-2026-12-09.tar.gz",
+       "u": "https://github.com/cataclysmbn/Cataclysm-BN/releases/download/2026-12-09/cbn-linux-curses-x64-2026-12-09.tar.gz",
+       "mb": 141.2
       },
       "Android": {
-       "n": "cbn-android-x64-2026-12-08.apk",
-       "u": "https://github.com/cataclysmbn/Cataclysm-BN/releases/download/2026-12-08/cbn-android-x64-2026-12-08.apk",
-       "mb": 424.3
+       "n": "cbn-android-x64-2026-12-09.apk",
+       "u": "https://github.com/cataclysmbn/Cataclysm-BN/releases/download/2026-12-09/cbn-android-x64-2026-12-09.apk",
+       "mb": 424.6
       }
      }
     }
@@ -616,27 +856,27 @@
      "src": "PocketPorts",
      "url": "https://github.com/CleverRaven/Cataclysm-DDA",
      "desc": "Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.",
-     "stars": 13633,
+     "stars": 13643,
      "lic": "NOASSERTION",
      "pushed": "2026-12-09",
      "archived": false,
      "doc": "https://github.com/CleverRaven/Cataclysm-DDA/blob/master/doc/Blank_Building_Template.txt",
      "rel": {
-      "tag": "cdda-experimental-2026-12-09-0542",
+      "tag": "cdda-experimental-2026-12-09-1426",
       "date": "2026-12-09",
-      "u": "https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-09-0542",
+      "u": "https://github.com/CleverRaven/Cataclysm-DDA/releases/tag/cdda-experimental-2026-12-09-1426",
       "pre": true
      },
      "dl": {
       "Linux": {
-       "n": "cdda-linux-terminal-only-x64-2026-12-09-0542.tar.gz",
-       "u": "https://github.com/CleverRaven/Cataclysm-DDA/releases/download/cdda-experimental-2026-12-09-0542/cdda-linux-terminal-only-x64-2026-12-09-0542.tar.gz",
+       "n": "cdda-linux-terminal-only-x64-2026-12-09-1426.tar.gz",
+       "u": "https://github.com/CleverRaven/Cataclysm-DDA/releases/download/cdda-experimental-2026-12-09-1426/cdda-linux-terminal-only-x64-2026-12-09-1426.tar.gz",
        "mb": 200.7
       },
       "Android": {
-       "n": "cdda-android-x32-2026-12-09-0542.apk",
-       "u": "https://github.com/CleverRaven/Cataclysm-DDA/releases/download/cdda-experimental-2026-12-09-0542/cdda-android-x32-2026-12-09-0542.apk",
-       "mb": 368.9
+       "n": "cdda-android-x32-2026-12-09-1426.apk",
+       "u": "https://github.com/CleverRaven/Cataclysm-DDA/releases/download/cdda-experimental-2026-12-09-1426/cdda-android-x32-2026-12-09-1426.apk",
+       "mb": 368.8
       }
      }
     }
@@ -673,7 +913,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/doukutsu-rs/doukutsu-rs",
      "desc": "A faithful and open-source remake of Cave Story's engine written in Rust",
-     "stars": 1335,
+     "stars": 1336,
      "lic": "MIT",
      "pushed": "2026-11-16",
      "archived": false,
@@ -763,9 +1003,9 @@
      "src": "PocketPorts",
      "url": "https://github.com/OpenLoco/OpenLoco",
      "desc": "An open source re-implementation of Chris Sawyer's Locomotion",
-     "stars": 1985,
+     "stars": 1986,
      "lic": "MIT",
-     "pushed": "2026-12-08",
+     "pushed": "2026-12-09",
      "archived": false,
      "doc": "https://github.com/OpenLoco/OpenLoco#readme",
      "rel": {
@@ -811,7 +1051,7 @@
      "kind": "port",
      "url": "https://github.com/TheAssemblyArmada/Vanilla-Conquer",
      "desc": "Vanilla Conquer provides clean, cross-platform builds of the C&C Remastered Collection and the standalone legacy games.",
-     "stars": 480,
+     "stars": 481,
      "lic": "NOASSERTION",
      "pushed": "2026-11-18",
      "archived": false,
@@ -863,7 +1103,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/OpenRA/OpenRA",
      "desc": "Open Source real-time strategy game engine for early Westwood games such as Command & Conquer: Red Alert written in C# using SDL and OpenGL. Runs on Windows, Linux, *BSD and Mac OS X.",
-     "stars": 17957,
+     "stars": 17963,
      "lic": "GPL-3.0",
      "pushed": "2026-11-22",
      "archived": false,
@@ -932,7 +1172,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/ammaarreshi/Generals-Mac-iOS-iPad",
      "desc": "Command & Conquer Generals: Zero Hour running natively on macOS, iPhone & iPad — real engine (EA GPL v3 source, via GeneralsX), DXVK/MoltenVK renderer, RTS touch controls. No game assets included.",
-     "stars": 1751,
+     "stars": 1753,
      "lic": "NOASSERTION",
      "pushed": "2026-07-05",
      "archived": false,
@@ -1001,7 +1241,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/omarelarab/ra2-engine",
      "desc": "Unofficial open-source Red Alert 2 / Yuri's Revenge engine for Windows and Android — play with your own game files, LAN and online multiplayer",
-     "stars": 47,
+     "stars": 48,
      "lic": "0BSD",
      "pushed": "2026-10-14",
      "archived": false,
@@ -1085,7 +1325,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/FWGS/cs16-client",
      "desc": "Counter-Strike reverse-engineered.",
-     "stars": 525,
+     "stars": 527,
      "lic": "NOASSERTION",
      "pushed": "2026-12-07",
      "archived": false,
@@ -1207,6 +1447,54 @@
    ],
    "img": "img/crash-team-racing.jpg",
    "imgsrc": "https://en.wikipedia.org/wiki/Crash_Team_Racing"
+  },
+  {
+   "id": "cyberpunk-2077",
+   "n": "Cyberpunk 2077",
+   "wiki": "Cyberpunk 2077",
+   "src": "ledger",
+   "orig": [
+    "PC"
+   ],
+   "projects": [
+    {
+     "repo": "brunodev85/winlator",
+     "title": "Winlator",
+     "type": "Emulator / compat layer",
+     "from": "PC",
+     "platforms": [
+      "Android"
+     ],
+     "evidence": {
+      "Android": "https://github.com/brunodev85/winlator/releases/tag/v11.2.0"
+     },
+     "data": "Install your own PC copy inside Winlator: copy the game folder or installer to the phone, open it from Winlator's D: drive and create a shortcut to the .exe. Pick a Turnip/VirGL driver and DXVK per the Winlator README. About 80 GB or more; needs a high-end phone, and expect low settings.",
+     "src": "ledger",
+     "kind": "emu",
+     "url": "https://github.com/brunodev85/winlator",
+     "desc": "Android application for running Windows applications with Wine and Box86/Box64",
+     "stars": 20448,
+     "lic": "LGPL-2.1",
+     "pushed": "2026-11-02",
+     "archived": false,
+     "doc": "https://github.com/brunodev85/winlator#readme",
+     "rel": {
+      "tag": "v11.2.0",
+      "date": "2026-08-19",
+      "u": "https://github.com/brunodev85/winlator/releases/tag/v11.2.0",
+      "pre": false
+     },
+     "dl": {
+      "Android": {
+       "n": "Winlator_11.2.apk",
+       "u": "https://github.com/brunodev85/winlator/releases/download/v11.2.0/Winlator_11.2.apk",
+       "mb": 157.5
+      }
+     }
+    }
+   ],
+   "img": "img/cyberpunk-2077.jpg",
+   "imgsrc": "https://en.wikipedia.org/wiki/Cyberpunk_2077"
   },
   {
    "id": "descent",
@@ -1341,7 +1629,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/diasurgical/DevilutionX",
      "desc": "Diablo build for modern operating systems",
-     "stars": 10089,
+     "stars": 10097,
      "lic": "NOASSERTION",
      "pushed": "2026-12-09",
      "archived": false,
@@ -1443,7 +1731,7 @@
      "kind": "emu",
      "url": "https://github.com/brunodev85/winlator",
      "desc": "Android application for running Windows applications with Wine and Box86/Box64",
-     "stars": 20432,
+     "stars": 20448,
      "lic": "LGPL-2.1",
      "pushed": "2026-11-02",
      "archived": false,
@@ -1495,7 +1783,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/dhewm/dhewm3",
      "desc": "dhewm 3 (Doom3 sourceport) main repository",
-     "stars": 2216,
+     "stars": 2218,
      "lic": "GPL-3.0",
      "pushed": "2026-11-09",
      "archived": false,
@@ -1565,7 +1853,7 @@
      "kind": "port",
      "url": "https://github.com/ZDoom/gzdoom",
      "desc": "GZDoom is a feature centric port for all Doom engine games, based on ZDoom, adding an OpenGL renderer and powerful scripting capabilities",
-     "stars": 3134,
+     "stars": 3135,
      "lic": "GPL-3.0",
      "pushed": "2026-08-10",
      "archived": false,
@@ -1697,7 +1985,7 @@
      "kind": "port",
      "url": "https://github.com/ZDoom/Raze",
      "desc": "Build engine port backed by GZDoom tech. Currently supports Duke Nukem 3D, Blood, Shadow Warrior, Redneck Rampage and Powerslave/Exhumed.",
-     "stars": 901,
+     "stars": 902,
      "lic": null,
      "pushed": "2026-11-01",
      "archived": false,
@@ -1774,7 +2062,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/lethal-guitar/RigelEngine",
      "desc": "A modern re-implementation of the classic DOS game Duke Nukem II",
-     "stars": 1027,
+     "stars": 1028,
      "lic": "GPL-2.0",
      "pushed": "2026-11-15",
      "archived": false,
@@ -1995,7 +2283,7 @@
      "kind": "open",
      "url": "https://github.com/endless-sky/endless-sky",
      "desc": "Space exploration, trading, and combat game.",
-     "stars": 7787,
+     "stars": 7793,
      "lic": "GPL-3.0",
      "pushed": "2026-12-07",
      "archived": false,
@@ -2051,7 +2339,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/alexbatalov/fallout1-ce",
      "desc": "Fallout for modern operating systems",
-     "stars": 3017,
+     "stars": 3019,
      "lic": "NOASSERTION",
      "pushed": "2025-01-15",
      "archived": false,
@@ -2115,7 +2403,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/alexbatalov/fallout2-ce",
      "desc": "Fallout 2 for modern operating systems",
-     "stars": 2540,
+     "stars": 2542,
      "lic": "NOASSERTION",
      "pushed": "2025-02-17",
      "archived": false,
@@ -2171,9 +2459,9 @@
      "kind": "open",
      "url": "https://github.com/freeciv/freeciv",
      "desc": "Freeciv is a Free and Open Source empire-building strategy game inspired by the history of human civilization. Upstream repository for the standalone Freeciv client and server. Report bugs and submit patches at https://redmine.freeciv.org/projects/freeciv",
-     "stars": 1642,
+     "stars": 1643,
      "lic": "GPL-2.0",
-     "pushed": "2026-12-06",
+     "pushed": "2026-12-10",
      "archived": false,
      "doc": "https://github.com/freeciv/freeciv#readme"
     }
@@ -2246,7 +2534,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/adamkulik/pocket-wormhole",
      "desc": "Native Android port for Project Wormhole, an FTL engine implementation by ZNix",
-     "stars": 82,
+     "stars": 83,
      "lic": "GPL-2.0",
      "pushed": "2026-11-02",
      "archived": false,
@@ -2294,7 +2582,7 @@
      "kind": "decomp",
      "url": "https://github.com/k4zmu2a/SpaceCadetPinball",
      "desc": "Decompilation of 3D Pinball for Windows – Space Cadet",
-     "stars": 4828,
+     "stars": 4831,
      "lic": "MIT",
      "pushed": "2024-08-21",
      "archived": false,
@@ -2388,7 +2676,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/Try/OpenGothic",
      "desc": "Reimplementation of Gothic 2 Notr",
-     "stars": 1700,
+     "stars": 1699,
      "lic": "MIT",
      "pushed": "2026-12-09",
      "archived": false,
@@ -2436,7 +2724,7 @@
      "kind": "emu",
      "url": "https://github.com/brunodev85/winlator",
      "desc": "Android application for running Windows applications with Wine and Box86/Box64",
-     "stars": 20432,
+     "stars": 20448,
      "lic": "LGPL-2.1",
      "pushed": "2026-11-02",
      "archived": false,
@@ -2491,14 +2779,14 @@
      "src": "PocketPorts",
      "url": "https://github.com/FWGS/xash3d-fwgs",
      "desc": "Xash3D FWGS engine",
-     "stars": 2994,
+     "stars": 2997,
      "lic": null,
-     "pushed": "2026-12-08",
+     "pushed": "2026-12-10",
      "archived": false,
      "doc": "https://github.com/FWGS/xash3d-fwgs#readme",
      "rel": {
       "tag": "continuous",
-      "date": "2026-12-06",
+      "date": "2026-12-10",
       "u": "https://github.com/FWGS/xash3d-fwgs/releases/tag/continuous",
       "pre": true
      },
@@ -2549,7 +2837,7 @@
      "kind": "emu",
      "url": "https://github.com/brunodev85/winlator",
      "desc": "Android application for running Windows applications with Wine and Box86/Box64",
-     "stars": 20432,
+     "stars": 20448,
      "lic": "LGPL-2.1",
      "pushed": "2026-11-02",
      "archived": false,
@@ -2710,9 +2998,9 @@
      "src": "PocketPorts",
      "url": "https://github.com/vcmi/vcmi",
      "desc": "Open-source engine for Heroes of Might and Magic III",
-     "stars": 6077,
+     "stars": 6081,
      "lic": "GPL-2.0",
-     "pushed": "2026-12-08",
+     "pushed": "2026-12-10",
      "archived": false,
      "doc": "https://github.com/vcmi/vcmi#readme",
      "rel": {
@@ -2773,9 +3061,9 @@
      "src": "PocketPorts",
      "url": "https://github.com/ja2-stracciatella/ja2-stracciatella",
      "desc": "The continuation of the venerable JA2-Stracciatella project.",
-     "stars": 552,
+     "stars": 554,
      "lic": null,
-     "pushed": "2026-11-19",
+     "pushed": "2026-12-09",
      "archived": false,
      "doc": "https://github.com/ja2-stracciatella/ja2-stracciatella/blob/master/COMPILATION.md",
      "rel": {
@@ -2826,7 +3114,7 @@
      "kind": "port",
      "url": "https://github.com/open-goal/jak-project",
      "desc": "Reviving the language that brought us the Jak & Daxter Series",
-     "stars": 3690,
+     "stars": 3689,
      "lic": "ISC",
      "pushed": "2026-12-08",
      "archived": false,
@@ -2878,7 +3166,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/AlisterT/openjazz",
      "desc": "OpenJazz",
-     "stars": 433,
+     "stars": 434,
      "lic": "GPL-2.0",
      "pushed": "2026-09-01",
      "archived": false,
@@ -2933,7 +3221,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/deathkiller/jazz2",
      "desc": "🎮 · Jazz² Resurrection: Open-source reimplementation of Jazz Jackrabbit 2",
-     "stars": 602,
+     "stars": 603,
      "lic": "GPL-3.0",
      "pushed": "2026-10-17",
      "archived": false,
@@ -2986,7 +3274,7 @@
      "kind": "emu",
      "url": "https://github.com/brunodev85/winlator",
      "desc": "Android application for running Windows applications with Wine and Box86/Box64",
-     "stars": 20432,
+     "stars": 20448,
      "lic": "LGPL-2.1",
      "pushed": "2026-11-02",
      "archived": false,
@@ -3034,7 +3322,7 @@
      "kind": "emu",
      "url": "https://github.com/brunodev85/winlator",
      "desc": "Android application for running Windows applications with Wine and Box86/Box64",
-     "stars": 20432,
+     "stars": 20448,
      "lic": "LGPL-2.1",
      "pushed": "2026-11-02",
      "archived": false,
@@ -3088,14 +3376,14 @@
      "src": "PocketPorts",
      "url": "https://github.com/isledecomp/isle-portable",
      "desc": "A portable version of LEGO Island (1997)",
-     "stars": 1109,
+     "stars": 1112,
      "lic": "LGPL-3.0",
-     "pushed": "2026-12-09",
+     "pushed": "2026-12-10",
      "archived": false,
      "doc": "https://github.com/isledecomp/isle-portable#readme",
      "rel": {
       "tag": "continuous",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "u": "https://github.com/isledecomp/isle-portable/releases/tag/continuous",
       "pre": false
      },
@@ -3193,9 +3481,9 @@
      "src": "PocketPorts",
      "url": "https://github.com/LBALab/lba2-classic-community",
      "desc": "Community-maintained source port of the original Little Big Adventure 2 (Twinsen’s Odyssey) engine.",
-     "stars": 122,
+     "stars": 123,
      "lic": "GPL-2.0",
-     "pushed": "2026-12-08",
+     "pushed": "2026-12-10",
      "archived": false,
      "doc": "https://github.com/LBALab/lba2-classic-community/blob/main/docs/COMPILER_NOTES.md",
      "rel": {
@@ -3246,9 +3534,9 @@
      "kind": "open",
      "url": "https://github.com/luanti-org/luanti",
      "desc": "Luanti (formerly Minetest) is an open source voxel game-creation platform with easy modding and game creation",
-     "stars": 13947,
+     "stars": 13950,
      "lic": "NOASSERTION",
-     "pushed": "2026-12-07",
+     "pushed": "2026-12-09",
      "archived": false,
      "doc": "https://github.com/luanti-org/luanti#readme",
      "rel": {
@@ -3296,7 +3584,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/Aleph-One-Marathon/alephone",
      "desc": "Aleph One is the open source continuation of Bungie’s Marathon 2 game engine.",
-     "stars": 831,
+     "stars": 832,
      "lic": "GPL-3.0",
      "pushed": "2026-11-26",
      "archived": false,
@@ -3395,7 +3683,7 @@
      "kind": "decomp",
      "url": "https://github.com/HarbourMasters/SpaghettiKart",
      "desc": "I have spaghetti, now i just need a kart",
-     "stars": 2523,
+     "stars": 2524,
      "lic": null,
      "pushed": "2026-10-22",
      "archived": false,
@@ -3579,7 +3867,7 @@
      "desc": "Open reimplementation of Might and Magic 6 7 8 game engine",
      "stars": 894,
      "lic": "LGPL-3.0",
-     "pushed": "2026-12-08",
+     "pushed": "2026-12-09",
      "archived": false,
      "doc": "https://github.com/OpenEnroth/OpenEnroth#readme",
      "rel": {
@@ -3628,7 +3916,7 @@
      "kind": "open",
      "url": "https://github.com/Anuken/Mindustry",
      "desc": "The automation tower defense RTS",
-     "stars": 30084,
+     "stars": 30094,
      "lic": "GPL-3.0",
      "pushed": "2026-11-18",
      "archived": false,
@@ -3670,7 +3958,7 @@
      "kind": "emu",
      "url": "https://github.com/brunodev85/winlator",
      "desc": "Android application for running Windows applications with Wine and Box86/Box64",
-     "stars": 20432,
+     "stars": 20448,
      "lic": "LGPL-2.1",
      "pushed": "2026-11-02",
      "archived": false,
@@ -3722,9 +4010,9 @@
      "kind": "emu",
      "url": "https://github.com/hrydgard/ppsspp",
      "desc": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues.",
-     "stars": 15091,
+     "stars": 15131,
      "lic": "NOASSERTION",
-     "pushed": "2026-12-09",
+     "pushed": "2026-12-10",
      "archived": false,
      "doc": "https://github.com/hrydgard/ppsspp/blob/master/notinstalled.txt",
      "rel": {
@@ -3749,6 +4037,54 @@
    ],
    "img": "img/monster-hunter-portable-3rd.jpg",
    "imgsrc": "https://en.wikipedia.org/wiki/Monster_Hunter_Portable_3rd"
+  },
+  {
+   "id": "mortal-kombat-11",
+   "n": "Mortal Kombat 11",
+   "wiki": "Mortal Kombat 11",
+   "src": "ledger",
+   "orig": [
+    "PC"
+   ],
+   "projects": [
+    {
+     "repo": "brunodev85/winlator",
+     "title": "Winlator",
+     "type": "Emulator / compat layer",
+     "from": "PC",
+     "platforms": [
+      "Android"
+     ],
+     "evidence": {
+      "Android": "https://github.com/brunodev85/winlator/releases/tag/v11.2.0"
+     },
+     "data": "Install your own PC copy inside Winlator: copy the game folder or installer to the phone, open it from Winlator's D: drive and create a shortcut to the .exe. Pick a Turnip/VirGL driver and DXVK per the Winlator README. About 25 GB or more; needs a high-end phone.",
+     "src": "ledger",
+     "kind": "emu",
+     "url": "https://github.com/brunodev85/winlator",
+     "desc": "Android application for running Windows applications with Wine and Box86/Box64",
+     "stars": 20448,
+     "lic": "LGPL-2.1",
+     "pushed": "2026-11-02",
+     "archived": false,
+     "doc": "https://github.com/brunodev85/winlator#readme",
+     "rel": {
+      "tag": "v11.2.0",
+      "date": "2026-08-19",
+      "u": "https://github.com/brunodev85/winlator/releases/tag/v11.2.0",
+      "pre": false
+     },
+     "dl": {
+      "Android": {
+       "n": "Winlator_11.2.apk",
+       "u": "https://github.com/brunodev85/winlator/releases/download/v11.2.0/Winlator_11.2.apk",
+       "mb": 157.5
+      }
+     }
+    }
+   ],
+   "img": "img/mortal-kombat-11.jpg",
+   "imgsrc": "https://en.wikipedia.org/wiki/Mortal_Kombat_11"
   },
   {
    "id": "mortal-kombat-shaolin-monks",
@@ -3776,9 +4112,9 @@
      "kind": "emu",
      "url": "https://github.com/ARMSX2/ARMSX2",
      "desc": "ARMSX2 - The Playstation 2 Emulator for ARM64 Platforms",
-     "stars": 2716,
+     "stars": 2726,
      "lic": "GPL-3.0",
-     "pushed": "2026-12-09",
+     "pushed": "2026-12-10",
      "archived": false,
      "doc": "https://github.com/ARMSX2/ARMSX2#readme",
      "rel": {
@@ -3919,7 +4255,7 @@
      "kind": "emu",
      "url": "https://github.com/brunodev85/winlator",
      "desc": "Android application for running Windows applications with Wine and Box86/Box64",
-     "stars": 20432,
+     "stars": 20448,
      "lic": "LGPL-2.1",
      "pushed": "2026-11-02",
      "archived": false,
@@ -3967,7 +4303,7 @@
      "kind": "emu",
      "url": "https://github.com/brunodev85/winlator",
      "desc": "Android application for running Windows applications with Wine and Box86/Box64",
-     "stars": 20432,
+     "stars": 20448,
      "lic": "LGPL-2.1",
      "pushed": "2026-11-02",
      "archived": false,
@@ -4048,7 +4384,7 @@
      "kind": "emu",
      "url": "https://github.com/brunodev85/winlator",
      "desc": "Android application for running Windows applications with Wine and Box86/Box64",
-     "stars": 20432,
+     "stars": 20448,
      "lic": "LGPL-2.1",
      "pushed": "2026-11-02",
      "archived": false,
@@ -4096,7 +4432,7 @@
      "kind": "emu",
      "url": "https://github.com/brunodev85/winlator",
      "desc": "Android application for running Windows applications with Wine and Box86/Box64",
-     "stars": 20432,
+     "stars": 20448,
      "lic": "LGPL-2.1",
      "pushed": "2026-11-02",
      "archived": false,
@@ -4267,9 +4603,9 @@
      "src": "PocketPorts",
      "url": "https://github.com/ppy/osu",
      "desc": "rhythm is just a *click* away!",
-     "stars": 19662,
+     "stars": 19669,
      "lic": "MIT",
-     "pushed": "2026-12-08",
+     "pushed": "2026-12-10",
      "archived": false,
      "doc": "https://github.com/ppy/osu#readme",
      "rel": {
@@ -4325,7 +4661,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/perfect-dark-pc-port/perfect_dark",
      "desc": "work in progress port of n64decomp/perfect_dark to modern platforms",
-     "stars": 2130,
+     "stars": 2131,
      "lic": "MIT",
      "pushed": "2026-10-27",
      "archived": false,
@@ -4360,7 +4696,7 @@
      "kind": "decomp",
      "url": "https://github.com/perfect-dark-pc-port/perfect_dark",
      "desc": "work in progress port of n64decomp/perfect_dark to modern platforms",
-     "stars": 2130,
+     "stars": 2131,
      "lic": "MIT",
      "pushed": "2026-10-27",
      "archived": false,
@@ -4393,7 +4729,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/Mr4xd3mn/perfect-dark-android",
      "desc": "A native Android port of the Perfect Dark decompilation, with on-screen touch controls.",
-     "stars": 11,
+     "stars": 12,
      "lic": "NOASSERTION",
      "pushed": "2026-10-26",
      "archived": false,
@@ -4491,37 +4827,37 @@
      "evidence": {
       "Android": "https://github.com/wszqkzqk/PvZ-Portable",
       "iPad": "https://github.com/wszqkzqk/PvZ-Portable",
-      "Linux": "https://github.com/wszqkzqk/PvZ-Portable/releases/tag/0.3.1"
+      "Linux": "https://github.com/wszqkzqk/PvZ-Portable/releases/tag/0.3.2"
      },
      "data": "Import main.pak and the properties folder from your copy of the GOTY edition.",
      "src": "PocketPorts",
      "url": "https://github.com/wszqkzqk/PvZ-Portable",
      "desc": "A cross-platform reimplementation of Plants vs. Zombies by the community. Aiming to bring 100% authentic experience of GOTY edition.",
-     "stars": 995,
+     "stars": 1000,
      "lic": "LGPL-3.0",
-     "pushed": "2026-12-09",
+     "pushed": "2026-12-10",
      "archived": false,
      "doc": "https://github.com/wszqkzqk/PvZ-Portable#readme",
      "rel": {
-      "tag": "0.3.1",
-      "date": "2026-12-09",
-      "u": "https://github.com/wszqkzqk/PvZ-Portable/releases/tag/0.3.1",
+      "tag": "0.3.2",
+      "date": "2026-12-10",
+      "u": "https://github.com/wszqkzqk/PvZ-Portable/releases/tag/0.3.2",
       "pre": false
      },
      "dl": {
       "Linux": {
        "n": "pvz-portable-archlinux-x86_64",
-       "u": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.3.1/pvz-portable-archlinux-x86_64",
+       "u": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.3.2/pvz-portable-archlinux-x86_64",
        "mb": 3.3
       },
       "Android": {
        "n": "pvz-portable-android-arm64-v8a.apk",
-       "u": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.3.1/pvz-portable-android-arm64-v8a.apk",
+       "u": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.3.2/pvz-portable-android-arm64-v8a.apk",
        "mb": 14.2
       },
       "iPad": {
        "n": "pvz-portable-ios-arm64.ipa",
-       "u": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.3.1/pvz-portable-ios-arm64.ipa",
+       "u": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.3.2/pvz-portable-ios-arm64.ipa",
        "mb": 4.3
       }
      }
@@ -4553,7 +4889,7 @@
      "kind": "rom",
      "url": "https://github.com/pret/pokecrystal",
      "desc": "Disassembly of Pokémon Crystal",
-     "stars": 2570,
+     "stars": 2572,
      "lic": null,
      "pushed": "2026-11-26",
      "archived": false,
@@ -4586,7 +4922,7 @@
      "kind": "rom",
      "url": "https://github.com/pret/pokeemerald",
      "desc": "Decompilation of Pokémon Emerald",
-     "stars": 3746,
+     "stars": 3748,
      "lic": null,
      "pushed": "2026-12-07",
      "archived": false,
@@ -4650,7 +4986,7 @@
      "kind": "rom",
      "url": "https://github.com/pret/pokered",
      "desc": "Disassembly of Pokémon Red/Blue",
-     "stars": 5055,
+     "stars": 5059,
      "lic": null,
      "pushed": "2026-11-24",
      "archived": false,
@@ -4730,7 +5066,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/JackandBeans/Snap64Recomp",
      "desc": "Native Windows, Linux, macOS and Android (beta) port of Pokémon Snap (N64) by static recompilation. Plays like the cartridge by default; every enhancement is opt-in. Bring your own dump; no game data is included.",
-     "stars": 147,
+     "stars": 148,
      "lic": "GPL-3.0",
      "pushed": "2026-11-30",
      "archived": false,
@@ -4757,6 +5093,54 @@
    ],
    "img": "img/pokemon-snap.jpg",
    "imgsrc": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Snap"
+  },
+  {
+   "id": "portal",
+   "n": "Portal",
+   "wiki": "Portal (video game)",
+   "src": "ledger",
+   "orig": [
+    "PC"
+   ],
+   "projects": [
+    {
+     "repo": "brunodev85/winlator",
+     "title": "Winlator",
+     "type": "Emulator / compat layer",
+     "from": "PC",
+     "platforms": [
+      "Android"
+     ],
+     "evidence": {
+      "Android": "https://github.com/brunodev85/winlator/releases/tag/v11.2.0"
+     },
+     "data": "Install your own PC copy inside Winlator: copy the game folder or installer to the phone, open it from Winlator's D: drive and create a shortcut to the .exe. Pick a Turnip/VirGL driver and DXVK per the Winlator README. Portal 2 is a separate PC game and installs the same way (the Switch sells both as Portal: Companion Collection).",
+     "src": "ledger",
+     "kind": "emu",
+     "url": "https://github.com/brunodev85/winlator",
+     "desc": "Android application for running Windows applications with Wine and Box86/Box64",
+     "stars": 20448,
+     "lic": "LGPL-2.1",
+     "pushed": "2026-11-02",
+     "archived": false,
+     "doc": "https://github.com/brunodev85/winlator#readme",
+     "rel": {
+      "tag": "v11.2.0",
+      "date": "2026-08-19",
+      "u": "https://github.com/brunodev85/winlator/releases/tag/v11.2.0",
+      "pre": false
+     },
+     "dl": {
+      "Android": {
+       "n": "Winlator_11.2.apk",
+       "u": "https://github.com/brunodev85/winlator/releases/download/v11.2.0/Winlator_11.2.apk",
+       "mb": 157.5
+      }
+     }
+    }
+   ],
+   "img": "img/portal.jpg",
+   "imgsrc": "https://en.wikipedia.org/wiki/Portal_(video_game)"
   },
   {
    "id": "prince-of-persia",
@@ -4818,7 +5202,7 @@
      "kind": "emu",
      "url": "https://github.com/brunodev85/winlator",
      "desc": "Android application for running Windows applications with Wine and Box86/Box64",
-     "stars": 20432,
+     "stars": 20448,
      "lic": "LGPL-2.1",
      "pushed": "2026-11-02",
      "archived": false,
@@ -4871,7 +5255,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/Novum/vkQuake",
      "desc": "Vulkan Quake port based on QuakeSpasm",
-     "stars": 2334,
+     "stars": 2336,
      "lic": "GPL-2.0",
      "pushed": "2026-11-29",
      "archived": false,
@@ -4903,23 +5287,23 @@
      "data": "Use the original PC files. For the first Quake, supply the PAK files in id1.",
      "src": "PocketPorts",
      "url": "https://github.com/sandstranger/com.mobilerpgpack.phone",
-     "desc": "Doom, Wolfenstein RPG series, Doom64 EX+, PsyDoom, Selaco (UZDoom), Perfect Dark, Arx Libertatis,  FTEQW (quake 1, quake2, quake 3, hexen 2), Widelands, Vanilla-Conquer (C&C Tiberiawn Dawn and C&C Red Alert), Classic-RBDOOM-3-BFG (Doom 3 BFG Edition)  Android ports",
+     "desc": "Doom, Wolfenstein RPG series, Doom64 EX+, PsyDoom, Selaco (UZDoom), Perfect Dark, Arx Libertatis,  FTEQW (quake 1, quake2, quake 3, hexen 2), Widelands, Vanilla-Conquer (C&C Tiberiawn Dawn and C&C Red Alert), Classic-RBDOOM-3-BFG (Doom 3 BFG Edition),Daikatana Android ports",
      "stars": 119,
      "lic": "GPL-3.0",
      "pushed": "2026-12-09",
      "archived": false,
      "doc": "https://github.com/sandstranger/com.mobilerpgpack.phone#readme",
      "rel": {
-      "tag": "4.1.1",
-      "date": "2026-12-08",
-      "u": "https://github.com/sandstranger/com.mobilerpgpack.phone/releases/tag/4.1.1",
+      "tag": "4.2.0",
+      "date": "2026-12-09",
+      "u": "https://github.com/sandstranger/com.mobilerpgpack.phone/releases/tag/4.2.0",
       "pre": false
      },
      "dl": {
       "Android": {
-       "n": "Classic_Core_google_release_arm64-v8a_v4.1.1_b150_2026_12_08_03_09.apk",
-       "u": "https://github.com/sandstranger/com.mobilerpgpack.phone/releases/download/4.1.1/Classic_Core_google_release_arm64-v8a_v4.1.1_b150_2026_12_08_03_09.apk",
-       "mb": 163.8
+       "n": "Classic_Core_google_release_arm64-v8a_v4.2.0_b151_2026_12_09_13_47.apk",
+       "u": "https://github.com/sandstranger/com.mobilerpgpack.phone/releases/download/4.2.0/Classic_Core_google_release_arm64-v8a_v4.2.0_b151_2026_12_09_13_47.apk",
+       "mb": 166.4
       }
      }
     },
@@ -4959,19 +5343,19 @@
      "desc": "Quake for iPhone & Apple Vision Pro — an iOS/visionOS port of vkQuake (Vulkan/MoltenVK) with a stereoscopic 3D mode. Bring your own game data.",
      "stars": 6,
      "lic": "GPL-2.0",
-     "pushed": "2026-11-04",
+     "pushed": "2026-12-09",
      "archived": false,
      "doc": "https://github.com/rebelancap/vkQuake-ios#readme",
      "rel": {
-      "tag": "v1.2.3",
-      "date": "2026-11-04",
-      "u": "https://github.com/rebelancap/vkQuake-ios/releases/tag/v1.2.3",
+      "tag": "v1.2.4",
+      "date": "2026-12-09",
+      "u": "https://github.com/rebelancap/vkQuake-ios/releases/tag/v1.2.4",
       "pre": false
      },
      "dl": {
       "iPad": {
-       "n": "vkQuake-1.2.3-iOS.ipa",
-       "u": "https://github.com/rebelancap/vkQuake-ios/releases/download/v1.2.3/vkQuake-1.2.3-iOS.ipa",
+       "n": "vkQuake-1.2.4-iOS.ipa",
+       "u": "https://github.com/rebelancap/vkQuake-ios/releases/download/v1.2.4/vkQuake-1.2.4-iOS.ipa",
        "mb": 5.3
       }
      }
@@ -5057,7 +5441,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/yquake2/yquake2",
      "desc": "The Yamagi Quake II client",
-     "stars": 1022,
+     "stars": 1023,
      "lic": "NOASSERTION",
      "pushed": "2026-12-03",
      "archived": false,
@@ -5117,7 +5501,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/ioquake/ioq3",
      "desc": "The ioquake3 community effort to continue supporting/developing id's Quake III Arena",
-     "stars": 2888,
+     "stars": 2889,
      "lic": "GPL-2.0",
      "pushed": "2026-11-04",
      "archived": false,
@@ -5170,7 +5554,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/skynettx/raptor",
      "desc": "Reversed-engineered source port from Raptor Call Of The Shadows",
-     "stars": 144,
+     "stars": 145,
      "lic": "GPL-2.0",
      "pushed": "2026-09-28",
      "archived": false,
@@ -5218,7 +5602,7 @@
      "kind": "emu",
      "url": "https://github.com/brunodev85/winlator",
      "desc": "Android application for running Windows applications with Wine and Box86/Box64",
-     "stars": 20432,
+     "stars": 20448,
      "lic": "LGPL-2.1",
      "pushed": "2026-11-02",
      "archived": false,
@@ -5268,7 +5652,7 @@
      "kind": "port",
      "url": "https://github.com/iortcw/iortcw",
      "desc": "Merge of ioquake3 features and fixes into RTCW code bases",
-     "stars": 782,
+     "stars": 783,
      "lic": "GPL-3.0",
      "pushed": "2024-06-27",
      "archived": false,
@@ -5301,7 +5685,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/emileb/OpenGames",
      "desc": "Collection of Open Source games for Android",
-     "stars": 57,
+     "stars": 58,
      "lic": null,
      "pushed": "2017-01-03",
      "archived": false,
@@ -5360,9 +5744,9 @@
      "src": "PocketPorts",
      "url": "https://github.com/OpenRCT2/OpenRCT2",
      "desc": "An open source re-implementation of RollerCoaster Tycoon 2 🎢",
-     "stars": 16671,
+     "stars": 16677,
      "lic": "GPL-3.0",
-     "pushed": "2026-12-08",
+     "pushed": "2026-12-09",
      "archived": false,
      "doc": "https://github.com/OpenRCT2/OpenRCT2#readme",
      "rel": {
@@ -5442,7 +5826,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/OpenXRay/xray-16",
      "desc": "Improved version of the X-Ray Engine, the game engine used in the world-famous S.T.A.L.K.E.R. game series by GSC Game World. Join OpenXRay! ;)",
-     "stars": 3629,
+     "stars": 3630,
      "lic": "NOASSERTION",
      "pushed": "2026-12-08",
      "archived": false,
@@ -5530,7 +5914,7 @@
      "kind": "open",
      "url": "https://github.com/00-Evan/shattered-pixel-dungeon",
      "desc": "Shattered Pixel Dungeon is an open-source traditional roguelike dungeon crawler with randomized levels and enemies, and hundreds of items to collect and use. It's based on the source code of Pixel Dungeon, by Watabou.",
-     "stars": 6936,
+     "stars": 6942,
      "lic": "GPL-3.0",
      "pushed": "2026-11-25",
      "archived": false,
@@ -5583,7 +5967,7 @@
      "kind": "open",
      "url": "https://github.com/yairm210/Unciv",
      "desc": "Open-source Android/Desktop remake of Civ V",
-     "stars": 11713,
+     "stars": 11718,
      "lic": "MPL-2.0",
      "pushed": "2026-12-08",
      "archived": false,
@@ -5636,9 +6020,9 @@
      "src": "PocketPorts",
      "url": "https://github.com/SlickAmogus/sh1pc",
      "desc": "Multiplatform and Feature-rich Port based on PSX decompilation of Silent Hill 1 made with Claude and Psycross. Still in beta and is in active development.",
-     "stars": 956,
+     "stars": 959,
      "lic": "GPL-3.0",
-     "pushed": "2026-12-08",
+     "pushed": "2026-12-10",
      "archived": false,
      "doc": "https://github.com/SlickAmogus/sh1pc#readme",
      "rel": {
@@ -5694,7 +6078,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/chrisboyle/sgtpuzzles",
      "desc": "Android port of Simon Tatham's Puzzles",
-     "stars": 750,
+     "stars": 751,
      "lic": "NOASSERTION",
      "pushed": "2025-10-21",
      "archived": false,
@@ -5716,6 +6100,54 @@
    ],
    "img": "img/sgt-puzzles.jpg",
    "imgsrc": "https://en.wikipedia.org/wiki/List_of_free_and_open-source_Android_applications"
+  },
+  {
+   "id": "singularity",
+   "n": "Singularity",
+   "wiki": "Singularity (video game)",
+   "src": "ledger",
+   "orig": [
+    "PC"
+   ],
+   "projects": [
+    {
+     "repo": "brunodev85/winlator",
+     "title": "Winlator",
+     "type": "Emulator / compat layer",
+     "from": "PC",
+     "platforms": [
+      "Android"
+     ],
+     "evidence": {
+      "Android": "https://github.com/brunodev85/winlator/releases/tag/v11.2.0"
+     },
+     "data": "Install your own PC copy inside Winlator: copy the game folder or installer to the phone, open it from Winlator's D: drive and create a shortcut to the .exe. Pick a Turnip/VirGL driver and DXVK per the Winlator README.",
+     "src": "ledger",
+     "kind": "emu",
+     "url": "https://github.com/brunodev85/winlator",
+     "desc": "Android application for running Windows applications with Wine and Box86/Box64",
+     "stars": 20448,
+     "lic": "LGPL-2.1",
+     "pushed": "2026-11-02",
+     "archived": false,
+     "doc": "https://github.com/brunodev85/winlator#readme",
+     "rel": {
+      "tag": "v11.2.0",
+      "date": "2026-08-19",
+      "u": "https://github.com/brunodev85/winlator/releases/tag/v11.2.0",
+      "pre": false
+     },
+     "dl": {
+      "Android": {
+       "n": "Winlator_11.2.apk",
+       "u": "https://github.com/brunodev85/winlator/releases/download/v11.2.0/Winlator_11.2.apk",
+       "mb": 157.5
+      }
+     }
+    }
+   ],
+   "img": "img/singularity.jpg",
+   "imgsrc": "https://en.wikipedia.org/wiki/Singularity_(video_game)"
   },
   {
    "id": "sonic-cd",
@@ -5832,9 +6264,9 @@
      "src": "PocketPorts",
      "url": "https://github.com/RSDKModding/Sonic-Mania-Decompilation",
      "desc": "A complete decompilation of Sonic Mania (2017)",
-     "stars": 849,
+     "stars": 851,
      "lic": "NOASSERTION",
-     "pushed": "2026-11-27",
+     "pushed": "2026-12-10",
      "archived": false,
      "doc": "https://github.com/RSDKModding/Sonic-Mania-Decompilation#readme",
      "rel": {
@@ -5869,7 +6301,7 @@
      "kind": "decomp",
      "url": "https://github.com/RSDKModding/RSDKv5-Decompilation",
      "desc": "A complete decompilation of Retro Engine (v5)",
-     "stars": 590,
+     "stars": 591,
      "lic": "NOASSERTION",
      "pushed": "2026-11-08",
      "archived": false,
@@ -5920,7 +6352,7 @@
      "kind": "open",
      "url": "https://github.com/STJr/SRB2",
      "desc": "SRB2 2.2 Public (GitLab Mirror)",
-     "stars": 578,
+     "stars": 579,
      "lic": "GPL-2.0",
      "pushed": "2026-12-06",
      "archived": false,
@@ -6015,7 +6447,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/yancharkin/SpelunkyClassicHD",
      "desc": "A modified version of Derek Yu's game Spelunky Classic.",
-     "stars": 262,
+     "stars": 263,
      "lic": "NOASSERTION",
      "pushed": "2026-08-25",
      "archived": false,
@@ -6152,7 +6584,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/JACoders/OpenJK",
      "desc": "Community effort to maintain and improve Jedi Academy (SP & MP) + Jedi Outcast (SP only) released by Raven Software",
-     "stars": 2356,
+     "stars": 2357,
      "lic": "GPL-2.0",
      "pushed": "2026-12-01",
      "archived": false,
@@ -6278,6 +6710,54 @@
    "imgsrc": "https://en.wikipedia.org/wiki/StarCraft_(video_game)"
   },
   {
+   "id": "street-fighter-x-tekken",
+   "n": "Street Fighter X Tekken",
+   "wiki": "Street Fighter X Tekken",
+   "src": "ledger",
+   "orig": [
+    "PC"
+   ],
+   "projects": [
+    {
+     "repo": "brunodev85/winlator",
+     "title": "Winlator",
+     "type": "Emulator / compat layer",
+     "from": "PC",
+     "platforms": [
+      "Android"
+     ],
+     "evidence": {
+      "Android": "https://github.com/brunodev85/winlator/releases/tag/v11.2.0"
+     },
+     "data": "Install your own PC copy inside Winlator: copy the game folder or installer to the phone, open it from Winlator's D: drive and create a shortcut to the .exe. Pick a Turnip/VirGL driver and DXVK per the Winlator README.",
+     "src": "ledger",
+     "kind": "emu",
+     "url": "https://github.com/brunodev85/winlator",
+     "desc": "Android application for running Windows applications with Wine and Box86/Box64",
+     "stars": 20448,
+     "lic": "LGPL-2.1",
+     "pushed": "2026-11-02",
+     "archived": false,
+     "doc": "https://github.com/brunodev85/winlator#readme",
+     "rel": {
+      "tag": "v11.2.0",
+      "date": "2026-08-19",
+      "u": "https://github.com/brunodev85/winlator/releases/tag/v11.2.0",
+      "pre": false
+     },
+     "dl": {
+      "Android": {
+       "n": "Winlator_11.2.apk",
+       "u": "https://github.com/brunodev85/winlator/releases/download/v11.2.0/Winlator_11.2.apk",
+       "mb": 157.5
+      }
+     }
+    }
+   ],
+   "img": "img/street-fighter-x-tekken.jpg",
+   "imgsrc": "https://en.wikipedia.org/wiki/Street_Fighter_X_Tekken"
+  },
+  {
    "id": "sm64-ghostship",
    "n": "Super Mario 64",
    "page": "https://www.xsmth.com/en/games/sm64-ghostship/",
@@ -6300,7 +6780,7 @@
      "kind": "decomp",
      "url": "https://github.com/sm64pc/sm64ex",
      "desc": "Fork of https://github.com/sm64-port/sm64-port with additional features.",
-     "stars": 1895,
+     "stars": 1896,
      "lic": null,
      "pushed": "2024-12-17",
      "archived": false,
@@ -6322,7 +6802,7 @@
      "kind": "decomp",
      "url": "https://github.com/coop-deluxe/sm64coopdx",
      "desc": "An official continuation of https://github.com/djoslin0/sm64ex-coop on sm64coopdx for the enhancements and progress it already has.",
-     "stars": 1585,
+     "stars": 1588,
      "lic": null,
      "pushed": "2026-12-06",
      "archived": false,
@@ -6439,9 +6919,9 @@
      "src": "PocketPorts",
      "url": "https://github.com/TheXTech/TheXTech",
      "desc": "The full port of the SMBX engine from VB6 into C++ and SDL2, FreeImage and MixerX",
-     "stars": 432,
+     "stars": 433,
      "lic": "GPL-3.0",
-     "pushed": "2026-12-09",
+     "pushed": "2026-12-10",
      "archived": false,
      "doc": "https://github.com/TheXTech/TheXTech#readme",
      "rel": {
@@ -6516,7 +6996,7 @@
      "desc": "A smashin' port for PC, Mac, and Linux!",
      "stars": 551,
      "lic": "NOASSERTION",
-     "pushed": "2026-12-08",
+     "pushed": "2026-12-09",
      "archived": false,
      "doc": "https://github.com/JRickey/BattleShip/blob/main/BUILDING.md",
      "rel": {
@@ -6606,9 +7086,9 @@
      "src": "PocketPorts",
      "url": "https://github.com/SuperTux/supertux",
      "desc": "SuperTux source code",
-     "stars": 3242,
+     "stars": 3244,
      "lic": "GPL-3.0",
-     "pushed": "2026-12-07",
+     "pushed": "2026-12-10",
      "archived": false,
      "doc": "https://github.com/SuperTux/supertux/blob/master/INSTALL.md",
      "rel": {
@@ -6667,7 +7147,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/supertuxkart/stk-code",
      "desc": "The code base of SuperTuxKart",
-     "stars": 5520,
+     "stars": 5522,
      "lic": "NOASSERTION",
      "pushed": "2026-12-04",
      "archived": false,
@@ -6808,9 +7288,9 @@
      "src": "PocketPorts",
      "url": "https://github.com/wesnoth/wesnoth",
      "desc": "An open source, turn-based strategy game with a high fantasy theme.",
-     "stars": 7029,
+     "stars": 7032,
      "lic": "GPL-2.0",
-     "pushed": "2026-12-08",
+     "pushed": "2026-12-09",
      "archived": false,
      "doc": "https://github.com/wesnoth/wesnoth/blob/master/INSTALL.md"
     }
@@ -6845,7 +7325,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/Interkarma/daggerfall-unity",
      "desc": "Open source recreation of Daggerfall in the Unity engine",
-     "stars": 3610,
+     "stars": 3612,
      "lic": "MIT",
      "pushed": "2026-11-13",
      "archived": false,
@@ -6963,7 +7443,7 @@
      "desc": "OpenMW is an open-source open-world RPG game engine that supports playing Morrowind. Main repo and issue tracker can be found here: https://gitlab.com/OpenMW/openmw/",
      "stars": 6828,
      "lic": "GPL-3.0",
-     "pushed": "2026-12-09",
+     "pushed": "2026-12-10",
      "archived": false,
      "doc": "https://github.com/OpenMW/openmw#readme",
      "rel": {
@@ -6994,7 +7474,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/Andiweli/OpenMW-Android",
      "desc": "Port of OpenMW (The Elder Scrolls: Morrowind) for Android and ChromeOS. Based on Cavebros' port, extended with optimizations, new Shaders and OpenMW 0.51.",
-     "stars": 83,
+     "stars": 84,
      "lic": "GPL-3.0",
      "pushed": "2026-12-07",
      "archived": false,
@@ -7082,9 +7562,9 @@
      "src": "PocketPorts",
      "url": "https://github.com/sdlpal/sdlpal",
      "desc": "SDL-based reimplementation of the classic Chinese-language RPG known as PAL.",
-     "stars": 2016,
+     "stars": 2018,
      "lic": "GPL-3.0",
-     "pushed": "2026-12-06",
+     "pushed": "2026-12-10",
      "archived": false,
      "doc": "https://github.com/sdlpal/sdlpal/blob/master/compile_flags.txt",
      "rel": {
@@ -7138,7 +7618,7 @@
      "kind": "decomp",
      "url": "https://github.com/snesrev/zelda3",
      "desc": "",
-     "stars": 5053,
+     "stars": 5054,
      "lic": "NOASSERTION",
      "pushed": "2026-10-02",
      "archived": false,
@@ -7213,7 +7693,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/Zelda64Recomp/Zelda64Recomp",
      "desc": "Static recompilation of Majora's Mask (and soon Ocarina of Time) for PC (Windows/Linux/Mac)",
-     "stars": 7807,
+     "stars": 7815,
      "lic": "GPL-3.0",
      "pushed": "2026-09-25",
      "archived": false,
@@ -7250,7 +7730,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/2ship2harkinian/2ship2harkinian",
      "desc": "",
-     "stars": 2573,
+     "stars": 2577,
      "lic": "CC0-1.0",
      "pushed": "2026-12-01",
      "archived": false,
@@ -7285,7 +7765,7 @@
      "kind": "decomp",
      "url": "https://github.com/2ship2harkinian/2ship2harkinian",
      "desc": "",
-     "stars": 2573,
+     "stars": 2577,
      "lic": "CC0-1.0",
      "pushed": "2026-12-01",
      "archived": false,
@@ -7406,7 +7886,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/HarbourMasters/Shipwright",
      "desc": "",
-     "stars": 6228,
+     "stars": 6237,
      "lic": "NOASSERTION",
      "pushed": "2026-12-09",
      "archived": false,
@@ -7439,7 +7919,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/Waterdish/Shipwright-Android",
      "desc": "Ship of Harkinian Android Port",
-     "stars": 687,
+     "stars": 688,
      "lic": null,
      "pushed": "2025-07-11",
      "archived": false,
@@ -7476,7 +7956,7 @@
      "desc": "Ship of Harkinian Android and iOS",
      "stars": 147,
      "lic": null,
-     "pushed": "2026-12-07",
+     "pushed": "2026-12-10",
      "archived": false,
      "doc": "https://github.com/linkzenic/Shipwright-Ports/blob/main/docs/BUILDING.md",
      "rel": {
@@ -7575,9 +8055,9 @@
      "src": "PocketPorts",
      "url": "https://github.com/TwilitRealm/dusklight",
      "desc": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
-     "stars": 6653,
+     "stars": 6656,
      "lic": "CC0-1.0",
-     "pushed": "2026-12-01",
+     "pushed": "2026-12-10",
      "archived": false,
      "doc": "https://github.com/TwilitRealm/dusklight/blob/main/docs/building.md",
      "rel": {
@@ -7698,9 +8178,9 @@
      "src": "PocketPorts",
      "url": "https://github.com/scummvm/scummvm",
      "desc": "ScummVM main repository",
-     "stars": 2925,
+     "stars": 2926,
      "lic": "GPL-3.0",
-     "pushed": "2026-12-09",
+     "pushed": "2026-12-10",
      "archived": false,
      "doc": "https://github.com/scummvm/scummvm#readme",
      "rel": {
@@ -7830,7 +8310,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/davius0210/simitone-android",
      "desc": "Re-implementation of The Sims 1 on Android, based off of FreeSO.",
-     "stars": 6,
+     "stars": 7,
      "lic": "MIT",
      "pushed": "2026-07-28",
      "archived": false,
@@ -7881,9 +8361,9 @@
      "src": "PocketPorts",
      "url": "https://github.com/CorsixTH/CorsixTH",
      "desc": "Open source clone of Theme Hospital",
-     "stars": 4769,
+     "stars": 4775,
      "lic": "NOASSERTION",
-     "pushed": "2026-12-08",
+     "pushed": "2026-12-09",
      "archived": false,
      "doc": "https://github.com/CorsixTH/CorsixTH#readme",
      "rel": {
@@ -8039,7 +8519,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/XProger/OpenLara",
      "desc": "Classic Tomb Raider open-source engine",
-     "stars": 5168,
+     "stars": 5170,
      "lic": "BSD-2-Clause",
      "pushed": "2026-07-26",
      "archived": false,
@@ -8079,7 +8559,7 @@
      "kind": "port",
      "url": "https://github.com/LostArtefacts/TRX",
      "desc": "Open source re-implementation of Tomb Raider I, Tomb Raider II and Tomb Raider III, along with additional enhancements and bugfixes",
-     "stars": 1053,
+     "stars": 1054,
      "lic": "GPL-3.0",
      "pushed": "2026-12-05",
      "archived": false,
@@ -8125,9 +8605,9 @@
      "kind": "open",
      "url": "https://github.com/taisei-project/taisei",
      "desc": "A free and open-source Touhou Project fangame",
-     "stars": 1682,
+     "stars": 1683,
      "lic": "NOASSERTION",
-     "pushed": "2026-12-07",
+     "pushed": "2026-12-09",
      "archived": false,
      "doc": "https://github.com/taisei-project/taisei/blob/master/doc/BUILD.rst",
      "rel": {
@@ -8176,9 +8656,9 @@
      "src": "PocketPorts",
      "url": "https://github.com/OpenTTD/OpenTTD",
      "desc": "OpenTTD is an open source simulation game based upon Transport Tycoon Deluxe",
-     "stars": 8575,
+     "stars": 8578,
      "lic": "NOASSERTION",
-     "pushed": "2026-12-08",
+     "pushed": "2026-12-09",
      "archived": false,
      "doc": "https://github.com/OpenTTD/OpenTTD/blob/master/COMPILING.md",
      "rel": {
@@ -8294,7 +8774,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/andyvand/opentyrian2000",
      "desc": "An open-source port of the DOS shoot-em-up Tyrian. Also for the ESP32(-S3)",
-     "stars": 57,
+     "stars": 58,
      "lic": "GPL-2.0",
      "pushed": "2026-11-13",
      "archived": false,
@@ -8380,7 +8860,7 @@
      "desc": "Exult is a project to recreate Ultima 7 for modern operating systems, using the game's original plot, data, and graphics files.",
      "stars": 715,
      "lic": "GPL-2.0",
-     "pushed": "2026-12-08",
+     "pushed": "2026-12-10",
      "archived": false,
      "doc": "https://github.com/exult/exult#readme",
      "rel": {
@@ -8428,7 +8908,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/KranX/Vangers",
      "desc": " The video game that combines elements of the racing and role-playing genres. ",
-     "stars": 748,
+     "stars": 749,
      "lic": "GPL-3.0",
      "pushed": "2026-12-08",
      "archived": false,
@@ -8472,7 +8952,7 @@
      "src": "PocketPorts",
      "url": "https://github.com/Warzone2100/warzone2100",
      "desc": "Command the forces of The Project in a battle to rebuild the world after mankind has been nearly destroyed by nuclear missiles. A 100% free and open source real-time strategy game for Windows, macOS, Linux, BSD+",
-     "stars": 4088,
+     "stars": 4089,
      "lic": "GPL-3.0",
      "pushed": "2026-12-09",
      "archived": false,
@@ -8741,7 +9221,7 @@
    "repo": "mgba-emu/mgba",
    "n": "mGBA",
    "what": "Game Boy, Game Boy Color, GBA",
-   "stars": 7668
+   "stars": 7676
   },
   {
    "repo": "SourMesen/Mesen2",
@@ -8753,7 +9233,7 @@
    "repo": "libretro/RetroArch",
    "n": "RetroArch",
    "what": "Nearly every system, via cores",
-   "stars": 14812
+   "stars": 14816
   },
   {
    "repo": "Swordfish90/Lemuroid",
@@ -8765,37 +9245,43 @@
    "repo": "rileytestut/Delta",
    "n": "Delta",
    "what": "iPad / iPhone: NES, SNES, GB, GBA, N64, DS",
-   "stars": 6297
+   "stars": 6304
   },
   {
    "repo": "altstoreio/AltStore",
    "n": "AltStore",
    "what": "iPad sideloading tool for .ipa files",
-   "stars": 15191
+   "stars": 15200
   },
   {
    "repo": "brunodev85/winlator",
    "n": "Winlator",
    "what": "Android: Windows PC games via Wine + Box64",
-   "stars": 20432
+   "stars": 20448
   },
   {
    "repo": "ARMSX2/ARMSX2",
    "n": "ARMSX2",
    "what": "Android / iPad: PlayStation 2",
-   "stars": 2716
+   "stars": 2726
   },
   {
    "repo": "hrydgard/ppsspp",
    "n": "PPSSPP",
    "what": "Android, Linux, iPad: PSP",
-   "stars": 15091
+   "stars": 15131
+  },
+  {
+   "repo": "aenu1/aps3e",
+   "n": "aPS3e",
+   "what": "Android: PlayStation 3 (experimental)",
+   "stars": 782
   },
   {
    "repo": "SideStore/SideStore",
    "n": "SideStore",
    "what": "iPad sideloading without a computer after setup",
-   "stars": 7976
+   "stars": 8001
   }
  ]
 }
