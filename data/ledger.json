@@ -527,6 +527,54 @@
    "imgsrc": "https://en.wikipedia.org/wiki/Black_(video_game)"
   },
   {
+   "id": "brothers-a-tale-of-two-sons",
+   "n": "Brothers: A Tale of Two Sons",
+   "wiki": "Brothers: A Tale of Two Sons",
+   "src": "ledger",
+   "orig": [
+    "PC"
+   ],
+   "projects": [
+    {
+     "repo": "brunodev85/winlator",
+     "title": "Winlator",
+     "type": "Emulator / compat layer",
+     "from": "PC",
+     "platforms": [
+      "Android"
+     ],
+     "evidence": {
+      "Android": "https://github.com/brunodev85/winlator/releases/tag/v11.2.0"
+     },
+     "data": "Install your own PC copy inside Winlator: copy the game folder or installer to the phone, open it from Winlator's D: drive and create a shortcut to the .exe. Pick a Turnip/VirGL driver and DXVK per the Winlator README. About 2 GB; runs on mid-range phones.",
+     "src": "ledger",
+     "kind": "emu",
+     "url": "https://github.com/brunodev85/winlator",
+     "desc": "Android application for running Windows applications with Wine and Box86/Box64",
+     "stars": 20448,
+     "lic": "LGPL-2.1",
+     "pushed": "2026-11-02",
+     "archived": false,
+     "doc": "https://github.com/brunodev85/winlator#readme",
+     "rel": {
+      "tag": "v11.2.0",
+      "date": "2026-08-19",
+      "u": "https://github.com/brunodev85/winlator/releases/tag/v11.2.0",
+      "pre": false
+     },
+     "dl": {
+      "Android": {
+       "n": "Winlator_11.2.apk",
+       "u": "https://github.com/brunodev85/winlator/releases/download/v11.2.0/Winlator_11.2.apk",
+       "mb": 157.5
+      }
+     }
+    }
+   ],
+   "img": "img/brothers-a-tale-of-two-sons.jpg",
+   "imgsrc": "https://en.wikipedia.org/wiki/Brothers%3A_A_Tale_of_Two_Sons"
+  },
+  {
    "id": "julius",
    "n": "Caesar III",
    "page": "https://www.xsmth.com/en/games/julius/",
@@ -1497,6 +1545,54 @@
    "imgsrc": "https://en.wikipedia.org/wiki/Cyberpunk_2077"
   },
   {
+   "id": "death-stranding",
+   "n": "Death Stranding",
+   "wiki": "Death Stranding",
+   "src": "ledger",
+   "orig": [
+    "PC"
+   ],
+   "projects": [
+    {
+     "repo": "brunodev85/winlator",
+     "title": "Winlator",
+     "type": "Emulator / compat layer",
+     "from": "PC",
+     "platforms": [
+      "Android"
+     ],
+     "evidence": {
+      "Android": "https://github.com/brunodev85/winlator/releases/tag/v11.2.0"
+     },
+     "data": "Install your own PC copy inside Winlator: copy the game folder or installer to the phone, open it from Winlator's D: drive and create a shortcut to the .exe. Pick a Turnip/VirGL driver and DXVK per the Winlator README. About 30 GB or more (the Director's Cut installs the same way); needs a high-end phone.",
+     "src": "ledger",
+     "kind": "emu",
+     "url": "https://github.com/brunodev85/winlator",
+     "desc": "Android application for running Windows applications with Wine and Box86/Box64",
+     "stars": 20448,
+     "lic": "LGPL-2.1",
+     "pushed": "2026-11-02",
+     "archived": false,
+     "doc": "https://github.com/brunodev85/winlator#readme",
+     "rel": {
+      "tag": "v11.2.0",
+      "date": "2026-08-19",
+      "u": "https://github.com/brunodev85/winlator/releases/tag/v11.2.0",
+      "pre": false
+     },
+     "dl": {
+      "Android": {
+       "n": "Winlator_11.2.apk",
+       "u": "https://github.com/brunodev85/winlator/releases/download/v11.2.0/Winlator_11.2.apk",
+       "mb": 157.5
+      }
+     }
+    }
+   ],
+   "img": "img/death-stranding.jpg",
+   "imgsrc": "https://en.wikipedia.org/wiki/Death_Stranding"
+  },
+  {
    "id": "descent",
    "n": "Descent",
    "page": "https://www.xsmth.com/en/games/descent/",
@@ -2435,6 +2531,39 @@
    ],
    "img": "img/fallout2-ce.jpg",
    "imgsrc": "https://en.wikipedia.org/wiki/Fallout_2"
+  },
+  {
+   "id": "forza-horizon-2",
+   "n": "Forza Horizon 2",
+   "wiki": "Forza Horizon 2",
+   "src": "ledger",
+   "orig": [
+    "Xbox 360"
+   ],
+   "projects": [
+    {
+     "repo": "aenu1/ax360e",
+     "title": "aX360e",
+     "type": "Emulator / compat layer",
+     "from": "Xbox 360",
+     "platforms": [
+      "Android"
+     ],
+     "evidence": {},
+     "data": "A dump of your own Forza Horizon 2 Xbox 360 disc (ISO or extracted GOD/XEX, about 9 GB). aX360e is an experimental Xenia port: needs a recent Snapdragon phone, expect slowdowns and glitches. There is no PC version.",
+     "src": "ledger",
+     "kind": "emu",
+     "url": "https://github.com/aenu1/ax360e",
+     "desc": "An experimental Android XBOX360 emulator based on Xenia and Xenia canary porting.",
+     "stars": 80,
+     "lic": null,
+     "pushed": "2026-11-30",
+     "archived": false,
+     "doc": "https://github.com/aenu1/ax360e#readme"
+    }
+   ],
+   "img": "img/forza-horizon-2.jpg",
+   "imgsrc": "https://en.wikipedia.org/wiki/Forza_Horizon_2"
   },
   {
    "id": "freeciv",
@@ -6708,6 +6837,54 @@
    ],
    "img": "img/starcraft64-recomp.jpg",
    "imgsrc": "https://en.wikipedia.org/wiki/StarCraft_(video_game)"
+  },
+  {
+   "id": "stray",
+   "n": "Stray",
+   "wiki": "Stray (video game)",
+   "src": "ledger",
+   "orig": [
+    "PC"
+   ],
+   "projects": [
+    {
+     "repo": "brunodev85/winlator",
+     "title": "Winlator",
+     "type": "Emulator / compat layer",
+     "from": "PC",
+     "platforms": [
+      "Android"
+     ],
+     "evidence": {
+      "Android": "https://github.com/brunodev85/winlator/releases/tag/v11.2.0"
+     },
+     "data": "Install your own PC copy inside Winlator: copy the game folder or installer to the phone, open it from Winlator's D: drive and create a shortcut to the .exe. Pick a Turnip/VirGL driver and DXVK per the Winlator README. About 6 GB.",
+     "src": "ledger",
+     "kind": "emu",
+     "url": "https://github.com/brunodev85/winlator",
+     "desc": "Android application for running Windows applications with Wine and Box86/Box64",
+     "stars": 20448,
+     "lic": "LGPL-2.1",
+     "pushed": "2026-11-02",
+     "archived": false,
+     "doc": "https://github.com/brunodev85/winlator#readme",
+     "rel": {
+      "tag": "v11.2.0",
+      "date": "2026-08-19",
+      "u": "https://github.com/brunodev85/winlator/releases/tag/v11.2.0",
+      "pre": false
+     },
+     "dl": {
+      "Android": {
+       "n": "Winlator_11.2.apk",
+       "u": "https://github.com/brunodev85/winlator/releases/download/v11.2.0/Winlator_11.2.apk",
+       "mb": 157.5
+      }
+     }
+    }
+   ],
+   "img": "img/stray.jpg",
+   "imgsrc": "https://en.wikipedia.org/wiki/Stray_(video_game)"
   },
   {
    "id": "street-fighter-x-tekken",

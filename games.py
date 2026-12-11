@@ -120,6 +120,11 @@ G = [
  ('brunodev85/winlator', 'Winlator', 'Singularity (video game)', 'PC', 'emu', WINLATOR),
  ('brunodev85/winlator', 'Winlator', 'Batman: Arkham City', 'PC', 'emu', WINLATOR + ' About 16 GB or more.'),
  ('aenu1/aps3e', 'aPS3e', "Asura's Wrath", 'PS3', 'emu', "A dump of your own Asura's Wrath PS3 disc, plus the PS3 system software file (PS3UPDAT.PUP) from Sony's site, installed in aPS3e first. The emulator is experimental: expect slowdowns and glitches. There is no PC version."),
+ # From @lota8329 TikTok "Open-world games on your phone" part 2 (Cyberpunk 2077 already listed above).
+ ('aenu1/ax360e', 'aX360e', 'Forza Horizon 2', 'Xbox 360', 'emu', "A dump of your own Forza Horizon 2 Xbox 360 disc (ISO or extracted GOD/XEX, about 9 GB). aX360e is an experimental Xenia port: needs a recent Snapdragon phone, expect slowdowns and glitches. There is no PC version."),
+ ('brunodev85/winlator', 'Winlator', 'Stray (video game)', 'PC', 'emu', WINLATOR + ' About 6 GB.'),
+ ('brunodev85/winlator', 'Winlator', 'Death Stranding', 'PC', 'emu', WINLATOR + " About 30 GB or more (the Director's Cut installs the same way); needs a high-end phone."),
+ ('brunodev85/winlator', 'Winlator', 'Brothers: A Tale of Two Sons', 'PC', 'emu', WINLATOR + ' About 2 GB; runs on mid-range phones.'),
 ]
 
 # Emulators to run ROM files, all open source with downloads outside app stores.
